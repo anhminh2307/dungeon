@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="Helmet" load_steps=5 format=3 uid="uid://s0agfui7disq"]
+
+[ext_resource type="Resource" uid="uid://dteg1duqcwv5y" path="res://Components/Inventory/Items/itemEffect/special_effect_manager.tres" id="1_vk4et"]
+[ext_resource type="Script" uid="uid://et1y4c4fg6r0" path="res://Components/Inventory/Items/Equipments/helmet.gd" id="2_g3cio"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="3_jlmgh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ega8"]
+atlas = ExtResource("3_jlmgh")
+region = Rect2(771.108, 7300.26, 57.6723, 54.4858)
+
+[resource]
+script = ExtResource("2_g3cio")
+sub_stat_type = Array[String](["DEF", "HP", "MANA"])
+random_main_stat = Vector2(10, 15)
+random_sub_stat = Vector2(7, 12)
+effect_pool = ExtResource("1_vk4et")
+main_stat = 0
+sub_stat_1 = 0
+sub_stat_2 = 0
+sub_stat_type_1 = ""
+sub_stat_type_2 = ""
+how_much = 2000
+rarity = 2
+id = ""
+name = "LMN-x800"
+texture = SubResource("AtlasTexture_7ega8")
+value = 500
+descrip = ""
+can_user = true
+metadata/_custom_type_script = "uid://et1y4c4fg6r0"

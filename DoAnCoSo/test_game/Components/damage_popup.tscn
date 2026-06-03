@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://bnuf0qbhfwhoa"]
+
+[ext_resource type="Script" uid="uid://uh8gf1frpqti" path="res://scripts/damage_popup.gd" id="1_63ehf"]
+[ext_resource type="FontFile" uid="uid://dmlpf005ah2pb" path="res://font-accets/Pixel Game.otf" id="1_bnvee"]
+
+[node name="damage_popup" type="Node2D"]
+z_index = 8
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_63ehf")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 5.0
+offset_right = 57.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(1, 0.937255, 0.0235294, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_fonts/font = ExtResource("1_bnvee")
+theme_override_font_sizes/font_size = 32
+text = "10"

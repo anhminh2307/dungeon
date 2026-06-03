@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Buff" load_steps=4 format=3 uid="uid://3p3hbefqakc5"]
+
+[ext_resource type="Script" uid="uid://cu23hxe2cx7dn" path="res://Components/Buff_System/buff.gd" id="1_3yk1w"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="2_q1utu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4o73c"]
+atlas = ExtResource("2_q1utu")
+region = Rect2(640.155, 4355.77, 63.7263, 60.3027)
+
+[resource]
+script = ExtResource("1_3yk1w")
+name = "DEF"
+texture = SubResource("AtlasTexture_4o73c")
+value = 2.0
+increFor = "DEF"
+metadata/_custom_type_script = "uid://cu23hxe2cx7dn"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SpecialEffect" load_steps=2 format=3 uid="uid://b0lqqrraaxif5"]
+
+[ext_resource type="Script" uid="uid://c0xxjb123mgxh" path="res://Components/Inventory/Items/itemEffect/special_eff.gd" id="1_cot4x"]
+
+[resource]
+script = ExtResource("1_cot4x")
+name = "THORN"
+discript = "phản dame khi bị dánh (quái thường)"
+power = 35
+metadata/_custom_type_script = "uid://c0xxjb123mgxh"

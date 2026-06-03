@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="Weapons" load_steps=5 format=3 uid="uid://daele2v50rsh5"]
+
+[ext_resource type="Resource" uid="uid://dteg1duqcwv5y" path="res://Components/Inventory/Items/itemEffect/special_effect_manager.tres" id="1_ihs6k"]
+[ext_resource type="Script" uid="uid://cbtr84mql2v1x" path="res://Components/Inventory/Items/Equipments/weapon.gd" id="2_s14w4"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="3_u5jci"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ib3o"]
+atlas = ExtResource("3_u5jci")
+region = Rect2(3.24884, 5763.86, 53.1818, 52.7153)
+
+[resource]
+script = ExtResource("2_s14w4")
+random_main_stat = Vector2(5, 12)
+random_sub_stat = Vector2(5, 10)
+effect_pool = ExtResource("1_ihs6k")
+main_stat = 0
+sub_stat_1 = 0
+sub_stat_2 = 0
+sub_stat_type_1 = ""
+sub_stat_type_2 = ""
+how_much = 0
+rarity = 0
+id = ""
+name = "kiếm nhỏ"
+texture = SubResource("AtlasTexture_6ib3o")
+value = 500
+descrip = ""
+can_user = true
+metadata/_custom_type_script = "uid://cbtr84mql2v1x"

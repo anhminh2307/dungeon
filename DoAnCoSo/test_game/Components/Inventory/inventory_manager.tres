@@ -1,0 +1,109 @@
+[gd_resource type="Resource" script_class="Inventory" load_steps=23 format=3 uid="uid://b3ixv8p8efetp"]
+
+[ext_resource type="Script" uid="uid://cpa58dmv7fmcj" path="res://Inventory_slot.gd" id="2_2g1tc"]
+[ext_resource type="Script" uid="uid://cqkn3c1yy262d" path="res://Components/Inventory/Inventory.gd" id="2_rgdru"]
+
+[sub_resource type="Resource" id="Resource_kjrkd"]
+script = ExtResource("2_2g1tc")
+amount = 1
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_rgdru"]
+script = ExtResource("2_2g1tc")
+amount = 1
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_vwi7o"]
+script = ExtResource("2_2g1tc")
+amount = 1
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_2g1tc"]
+script = ExtResource("2_2g1tc")
+amount = 1
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_ysdfs"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_60akf"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_rqpiy"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_fhjl1"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_r7wnd"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_s7ycy"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_t6cmg"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_jjwgx"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_ybr17"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_g24b1"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_hycf4"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_prahr"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_dykob"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_hfpqg"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_8wv3b"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[sub_resource type="Resource" id="Resource_ujgcf"]
+script = ExtResource("2_2g1tc")
+amount = 0
+metadata/_custom_type_script = "uid://cpa58dmv7fmcj"
+
+[resource]
+script = ExtResource("2_rgdru")
+slots = Array[ExtResource("2_2g1tc")]([SubResource("Resource_kjrkd"), SubResource("Resource_rgdru"), SubResource("Resource_vwi7o"), SubResource("Resource_2g1tc"), SubResource("Resource_ysdfs"), SubResource("Resource_60akf"), SubResource("Resource_rqpiy"), SubResource("Resource_fhjl1"), SubResource("Resource_r7wnd"), SubResource("Resource_s7ycy"), SubResource("Resource_t6cmg"), SubResource("Resource_jjwgx"), SubResource("Resource_ybr17"), SubResource("Resource_g24b1"), SubResource("Resource_hycf4"), SubResource("Resource_prahr"), SubResource("Resource_dykob"), SubResource("Resource_hfpqg"), SubResource("Resource_8wv3b"), SubResource("Resource_ujgcf")])
+metadata/_custom_type_script = "uid://cqkn3c1yy262d"

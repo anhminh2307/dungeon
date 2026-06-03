@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="SpecialEffectPool" load_steps=18 format=3 uid="uid://dteg1duqcwv5y"]
+
+[ext_resource type="Script" uid="uid://c0xxjb123mgxh" path="res://Components/Inventory/Items/itemEffect/special_eff.gd" id="1_m4ti6"]
+[ext_resource type="Resource" uid="uid://odaec6gmsmm6" path="res://Components/Inventory/Items/itemEffect/armor/gold_buff.tres" id="2_0vyrd"]
+[ext_resource type="Resource" uid="uid://m2d18r57rbpg" path="res://Components/Inventory/Items/itemEffect/armor/Hp_buff_armor.tres" id="3_4rx8o"]
+[ext_resource type="Resource" uid="uid://bi3abjy8b684c" path="res://Components/Inventory/Items/itemEffect/armor/nonEff.tres" id="4_862ej"]
+[ext_resource type="Resource" uid="uid://coi0oheibeqli" path="res://Components/Inventory/Items/itemEffect/armor/recover_hp.tres" id="5_2jij2"]
+[ext_resource type="Resource" uid="uid://bs3x3qe1ela2b" path="res://Components/Inventory/Items/itemEffect/helmet/def_buff.tres" id="6_4i6po"]
+[ext_resource type="Resource" uid="uid://dfc48ahphhmim" path="res://Components/Inventory/Items/itemEffect/helmet/Hp_buff.tres" id="7_nr0kf"]
+[ext_resource type="Resource" uid="uid://bkmdpyvp5qiuc" path="res://Components/Inventory/Items/itemEffect/helmet/mana_buff.tres" id="8_5rmh1"]
+[ext_resource type="Resource" uid="uid://b0lqqrraaxif5" path="res://Components/Inventory/Items/itemEffect/helmet/thorn.tres" id="9_1yug2"]
+[ext_resource type="Script" uid="uid://bjeqt2bcmatl7" path="res://Components/Inventory/Items/itemEffect/spacila_effect_manager.gd" id="10_5degh"]
+[ext_resource type="Resource" uid="uid://c1o7mvqvw3ajh" path="res://Components/Inventory/Items/itemEffect/shoe/dash_buff.tres" id="11_blg27"]
+[ext_resource type="Resource" uid="uid://dtod153rqu5m1" path="res://Components/Inventory/Items/itemEffect/shoe/spd_buff.tres" id="12_1so0o"]
+[ext_resource type="Resource" uid="uid://cknnp1msoe7sy" path="res://Components/Inventory/Items/itemEffect/weapons_effect/atk_buff.tres" id="13_h7ou6"]
+[ext_resource type="Resource" uid="uid://dq80lhnjvcruy" path="res://Components/Inventory/Items/itemEffect/weapons_effect/crit_buff.tres" id="14_0718y"]
+[ext_resource type="Resource" uid="uid://dvfaau63qypwm" path="res://Components/Inventory/Items/itemEffect/weapons_effect/lifesteal.tres" id="15_irufr"]
+[ext_resource type="Resource" uid="uid://d3tstq8k2dhdh" path="res://Components/Inventory/Items/itemEffect/weapons_effect/magic_ball.tres" id="16_83i88"]
+[ext_resource type="Resource" uid="uid://dwhoanrjoq5mv" path="res://Components/Inventory/Items/itemEffect/weapons_effect/skill_scale.tres" id="17_0fo8f"]
+
+[resource]
+script = ExtResource("10_5degh")
+weapons_eff = Array[ExtResource("1_m4ti6")]([ExtResource("13_h7ou6"), ExtResource("14_0718y"), ExtResource("15_irufr"), ExtResource("16_83i88"), ExtResource("17_0fo8f")])
+helmet_eff = Array[ExtResource("1_m4ti6")]([ExtResource("6_4i6po"), ExtResource("7_nr0kf"), ExtResource("8_5rmh1"), ExtResource("9_1yug2")])
+armor_eff = Array[ExtResource("1_m4ti6")]([ExtResource("2_0vyrd"), ExtResource("3_4rx8o"), ExtResource("4_862ej"), ExtResource("5_2jij2")])
+shoe_eff = Array[ExtResource("1_m4ti6")]([ExtResource("11_blg27"), ExtResource("12_1so0o")])
+metadata/_custom_type_script = "uid://bjeqt2bcmatl7"

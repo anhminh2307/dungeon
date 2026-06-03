@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Buff" load_steps=3 format=3 uid="uid://c8d1o8bnqjahc"]
+
+[ext_resource type="Script" uid="uid://cu23hxe2cx7dn" path="res://Components/Buff_System/buff.gd" id="1_633bc"]
+[ext_resource type="Texture2D" uid="uid://c3ttfx2bvy63u" path="res://pixelArt/EditAccets/gold.png" id="2_x5wxa"]
+
+[resource]
+script = ExtResource("1_633bc")
+name = "gold"
+texture = ExtResource("2_x5wxa")
+value = 20.0
+increFor = "GOLD"
+metadata/_custom_type_script = "uid://cu23hxe2cx7dn"

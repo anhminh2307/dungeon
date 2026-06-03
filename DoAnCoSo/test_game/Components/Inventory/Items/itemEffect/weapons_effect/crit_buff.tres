@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SpecialEffect" load_steps=2 format=3 uid="uid://dq80lhnjvcruy"]
+
+[ext_resource type="Script" uid="uid://c0xxjb123mgxh" path="res://Components/Inventory/Items/itemEffect/special_eff.gd" id="1_25s0m"]
+
+[resource]
+script = ExtResource("1_25s0m")
+name = "CRIT"
+discript = "tăng khả năng crit chém thường"
+power = 20
+metadata/_custom_type_script = "uid://c0xxjb123mgxh"

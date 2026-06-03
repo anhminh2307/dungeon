@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="heal_item" load_steps=4 format=3 uid="uid://dgqccej1g7lsb"]
+
+[ext_resource type="Script" uid="uid://c4w0qukp7g5xe" path="res://Components/Inventory/Items/Item_usables/heal_item.gd" id="1_ca43u"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="2_ca43u"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bh2uq"]
+atlas = ExtResource("2_ca43u")
+region = Rect2(960.194, 1021.46, 63.6148, 66.3137)
+
+[resource]
+script = ExtResource("1_ca43u")
+heal_amount = 50
+time_eff = 0.0
+how_much = 70.0
+id = "5"
+name = "Bình Máu Lớn"
+texture = SubResource("AtlasTexture_bh2uq")
+value = 20
+descrip = "Hồi 20 máu"
+can_user = true
+metadata/_custom_type_script = "uid://c4w0qukp7g5xe"

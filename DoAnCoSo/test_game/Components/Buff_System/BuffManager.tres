@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="buff_manager" load_steps=13 format=3 uid="uid://bqbvi8mg2yxqs"]
+
+[ext_resource type="Script" uid="uid://cu23hxe2cx7dn" path="res://Components/Buff_System/buff.gd" id="1_e6qxu"]
+[ext_resource type="Resource" uid="uid://c56hplvbrp40" path="res://Components/Buff_System/buffs/atk_buff.tres" id="2_82ufi"]
+[ext_resource type="Resource" uid="uid://p6j84e6brsjm" path="res://Components/Buff_System/buffs/attack_speed_buff.tres" id="3_jwohg"]
+[ext_resource type="Resource" uid="uid://3p3hbefqakc5" path="res://Components/Buff_System/buffs/def_buff.tres" id="4_cne2n"]
+[ext_resource type="Resource" uid="uid://c8d1o8bnqjahc" path="res://Components/Buff_System/buffs/gold_buff.tres" id="5_jchga"]
+[ext_resource type="Resource" uid="uid://cq4fysm67cqd8" path="res://Components/Buff_System/buffs/heath_buff.tres" id="6_sco6a"]
+[ext_resource type="Resource" uid="uid://cumvkdfr72w58" path="res://Components/Buff_System/buffs/mana_buff.tres" id="7_0i4k4"]
+[ext_resource type="Resource" uid="uid://bsv4mkvachgy1" path="res://Components/Buff_System/buffs/hp_recover_buff.tres" id="8_e6qxu"]
+[ext_resource type="Resource" uid="uid://bj23rgxubfoox" path="res://Components/Buff_System/buffs/mana_recover_buff.tres" id="9_82ufi"]
+[ext_resource type="Resource" uid="uid://cctcaoa5s47mf" path="res://Components/Buff_System/buffs/skill_scale_buff.tres" id="10_eeqb3"]
+[ext_resource type="Resource" uid="uid://dhmqtysod1lnx" path="res://Components/Buff_System/buffs/speed_buff.tres" id="11_pdkbi"]
+[ext_resource type="Script" uid="uid://hi4xymjg764m" path="res://Components/Buff_System/buff_manager.gd" id="12_lh2xi"]
+
+[resource]
+script = ExtResource("12_lh2xi")
+_buffs = Array[ExtResource("1_e6qxu")]([ExtResource("3_jwohg"), ExtResource("4_cne2n"), ExtResource("5_jchga"), ExtResource("6_sco6a"), ExtResource("8_e6qxu"), ExtResource("7_0i4k4"), ExtResource("9_82ufi"), ExtResource("10_eeqb3"), ExtResource("11_pdkbi"), ExtResource("2_82ufi")])
+metadata/_custom_type_script = "uid://hi4xymjg764m"

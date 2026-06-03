@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SpecialEffect" load_steps=2 format=3 uid="uid://bi3abjy8b684c"]
+
+[ext_resource type="Script" uid="uid://c0xxjb123mgxh" path="res://Components/Inventory/Items/itemEffect/special_eff.gd" id="1_v75o5"]
+
+[resource]
+script = ExtResource("1_v75o5")
+name = "NO"
+discript = "không có gì cả"
+power = 0
+metadata/_custom_type_script = "uid://c0xxjb123mgxh"

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="Weapons" load_steps=5 format=3 uid="uid://ddesueqfv0hug"]
+
+[ext_resource type="Resource" uid="uid://dteg1duqcwv5y" path="res://Components/Inventory/Items/itemEffect/special_effect_manager.tres" id="1_ans58"]
+[ext_resource type="Script" uid="uid://cbtr84mql2v1x" path="res://Components/Inventory/Items/Equipments/weapon.gd" id="2_s3rld"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="3_l02r7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2c2c5"]
+atlas = ExtResource("3_l02r7")
+region = Rect2(643.697, 5759.8, 63.6316, 63.6313)
+
+[resource]
+script = ExtResource("2_s3rld")
+random_main_stat = Vector2(5, 10)
+random_sub_stat = Vector2(5, 10)
+effect_pool = ExtResource("1_ans58")
+main_stat = 0
+sub_stat_1 = 0
+sub_stat_2 = 0
+sub_stat_type_1 = ""
+sub_stat_type_2 = ""
+how_much = 1000
+rarity = 0
+id = ""
+name = ""
+texture = SubResource("AtlasTexture_2c2c5")
+value = 400
+descrip = ""
+can_user = true
+metadata/_custom_type_script = "uid://cbtr84mql2v1x"

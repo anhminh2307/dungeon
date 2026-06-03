@@ -1,0 +1,43 @@
+[gd_scene load_steps=4 format=3 uid="uid://53xj625dpbcb"]
+
+[ext_resource type="Script" uid="uid://0sldy1p61n4y" path="res://Skill/magic_ball.gd" id="1_5tvum"]
+[ext_resource type="Texture2D" uid="uid://boec52pewi4ul" path="res://pixelArt/EditAccets/skills/Lava.png" id="1_wi2tv"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5tvum"]
+radius = 12.5
+
+[node name="magic_ball" type="Node2D"]
+script = ExtResource("1_5tvum")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+offset_left = 1.0
+offset_top = -1.0
+offset_right = 1.0
+offset_bottom = -1.0
+
+[node name="Sprite2D" type="Sprite2D" parent="HBoxContainer"]
+position = Vector2(0, -45)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_wi2tv")
+
+[node name="Area2D" type="Area2D" parent="HBoxContainer/Sprite2D"]
+collision_layer = 128
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HBoxContainer/Sprite2D/Area2D"]
+shape = SubResource("CircleShape2D_5tvum")
+
+[node name="Sprite2D2" type="Sprite2D" parent="HBoxContainer"]
+position = Vector2(0, 45)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_wi2tv")
+
+[node name="Area2D" type="Area2D" parent="HBoxContainer/Sprite2D2"]
+collision_layer = 128
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HBoxContainer/Sprite2D2/Area2D"]
+shape = SubResource("CircleShape2D_5tvum")
+
+[connection signal="body_entered" from="HBoxContainer/Sprite2D/Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="HBoxContainer/Sprite2D2/Area2D" to="." method="_on_area_2d_body_entered"]

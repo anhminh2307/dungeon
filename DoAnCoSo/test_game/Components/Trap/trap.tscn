@@ -1,0 +1,71 @@
+[gd_scene load_steps=7 format=3 uid="uid://blj8tf1sahnh4"]
+
+[ext_resource type="Texture2D" uid="uid://c17s76t8ve8pc" path="res://pixelArt/EditAccets/Trap/BayDap/floor_spikes_anim_f0.png" id="1_6tqrv"]
+[ext_resource type="Script" uid="uid://ctxw30bpcp8dk" path="res://Components/Trap/Script/trap.gd" id="1_gmjl4"]
+[ext_resource type="Texture2D" uid="uid://ktopdgfkh0av" path="res://pixelArt/EditAccets/Trap/BayDap/floor_spikes_anim_f1.png" id="2_gmjl4"]
+[ext_resource type="Texture2D" uid="uid://vcuwp7jdwlp" path="res://pixelArt/EditAccets/Trap/BayDap/floor_spikes_anim_f2.png" id="3_3q11a"]
+[ext_resource type="Texture2D" uid="uid://cbwuy3gtf2af4" path="res://pixelArt/EditAccets/Trap/BayDap/floor_spikes_anim_f3.png" id="4_0mhym"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x41pv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6tqrv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_gmjl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3q11a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0mhym")
+}],
+"loop": false,
+"name": &"begin",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_0mhym")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3q11a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_gmjl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_6tqrv")
+}],
+"loop": false,
+"name": &"end",
+"speed": 4.0
+}]
+
+[node name="Trap" type="Node2D"]
+script = ExtResource("1_gmjl4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_x41pv")
+animation = &"begin"
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="nail_1" type="CollisionPolygon2D" parent="Area2D"]
+polygon = PackedVector2Array(-4, 2, -4, 0, -3, 0, -3, 2, -2, 2, -2, 4, -3, 4, -4, 4, -5, 4, -5, 2)
+
+[node name="nail_2" type="CollisionPolygon2D" parent="Area2D"]
+polygon = PackedVector2Array(2, 2, 2, 4, 5, 4, 5, 2, 4, 2, 4, 0, 3, 0, 3, 2)
+
+[node name="nail_3" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(-7, -6)
+polygon = PackedVector2Array(2, 2, 2, 4, 5, 4, 5, 2, 4, 2, 4, 0, 3, 0, 3, 2)
+
+[node name="nail_4" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(0, -6)
+polygon = PackedVector2Array(2, 2, 2, 4, 5, 4, 5, 2, 4, 2, 4, 0, 3, 0, 3, 2)
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

@@ -1,0 +1,62 @@
+[gd_scene load_steps=12 format=3 uid="uid://lu4nkmfmacxt"]
+
+[ext_resource type="Script" uid="uid://dgq8ff52jb3e0" path="res://scripts/audio_manager.gd" id="1_6qf7b"]
+[ext_resource type="AudioStream" uid="uid://cs7u0dg1llnmg" path="res://pixelArt/EditAccets/skills/fireBall/fireball.mp3" id="2_6qf7b"]
+[ext_resource type="AudioStream" uid="uid://bweyjjjm2wdx8" path="res://sound/coin-collect-tower-geometry-dash.mp3" id="3_u3145"]
+[ext_resource type="AudioStream" uid="uid://bt8mw3f23i8k2" path="res://sound/slash.mp3" id="4_yd8fv"]
+[ext_resource type="AudioStream" uid="uid://skm7s5vcdvj5" path="res://sound/windCut.mp3" id="5_hm8qx"]
+[ext_resource type="AudioStream" uid="uid://bk6lnajgfnayy" path="res://sound/laser_shot.mp3" id="6_5m1p0"]
+[ext_resource type="AudioStream" uid="uid://cw3v2iuc3ckv0" path="res://sound/arrowA.mp3" id="7_golnn"]
+[ext_resource type="AudioStream" uid="uid://cwb224hx5ka08" path="res://sound/hurt.mp3" id="8_40w53"]
+[ext_resource type="AudioStream" uid="uid://d0s7d86ahvsls" path="res://sound/sound_game_TFT Set 10 - Maestro Jhin x Pentakill - League SFX.mp3" id="9_jc7kl"]
+[ext_resource type="AudioStream" uid="uid://bcs8o3jgximi1" path="res://sound/dinh3slime.mp3" id="10_8ty3e"]
+[ext_resource type="AudioStream" uid="uid://pfkngnrmdyxr" path="res://sound/slime_slash.mp3" id="11_fo7ij"]
+
+[node name="AudioManager" type="Node"]
+script = ExtResource("1_6qf7b")
+
+[node name="fire" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_6qf7b")
+volume_db = -30.0
+pitch_scale = 1.55
+
+[node name="collect_gold" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_u3145")
+volume_db = -20.0
+
+[node name="slash" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_yd8fv")
+volume_db = -40.0
+pitch_scale = 1.4
+
+[node name="windCut" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_hm8qx")
+volume_db = -15.0
+pitch_scale = 1.43
+
+[node name="laser_beam" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_5m1p0")
+volume_db = -35.0
+
+[node name="bowA" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_golnn")
+volume_db = -30.0
+pitch_scale = 2.0
+
+[node name="hurt" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_40w53")
+volume_db = -30.0
+
+[node name="sound_game" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9_jc7kl")
+volume_db = -30.0
+autoplay = true
+parameters/looping = true
+
+[node name="dinh3" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_8ty3e")
+volume_db = -20.0
+
+[node name="slime_slash" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("11_fo7ij")
+volume_db = -20.0

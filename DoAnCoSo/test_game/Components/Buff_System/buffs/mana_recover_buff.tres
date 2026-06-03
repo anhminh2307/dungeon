@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Buff" load_steps=4 format=3 uid="uid://bj23rgxubfoox"]
+
+[ext_resource type="Script" uid="uid://cu23hxe2cx7dn" path="res://Components/Buff_System/buff.gd" id="1_5xpdk"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="2_cxpxs"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_507yd"]
+atlas = ExtResource("2_cxpxs")
+region = Rect2(710.568, 2375.12, 59.7593, 57.446)
+
+[resource]
+script = ExtResource("1_5xpdk")
+name = "MANA/2s"
+texture = SubResource("AtlasTexture_507yd")
+value = 1.0
+increFor = "MANA_RECOVER"
+metadata/_custom_type_script = "uid://cu23hxe2cx7dn"

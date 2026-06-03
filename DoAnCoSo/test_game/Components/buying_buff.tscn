@@ -1,0 +1,69 @@
+[gd_scene load_steps=7 format=3 uid="uid://cdcf53nfhnhcc"]
+
+[ext_resource type="Texture2D" uid="uid://baf6evrkf6o34" path="res://pixelArt/EditAccets/GUI.png" id="1_g5fdu"]
+[ext_resource type="PackedScene" uid="uid://d25s3bkloub66" path="res://Components/gold_panel.tscn" id="2_7t0ks"]
+
+[sub_resource type="Theme" id="Theme_tyg5r"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uemdc"]
+atlas = ExtResource("1_g5fdu")
+region = Rect2(1.05931, 34.216, 44.927, 44.6083)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dcwyq"]
+texture = SubResource("AtlasTexture_uemdc")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxrvl"]
+atlas = ExtResource("1_g5fdu")
+region = Rect2(128.815, 241.015, 14.569, 13.9953)
+
+[node name="buyingBuff" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = -1.0
+offset_right = 3.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_tyg5r")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="UI"]
+offset_left = 7.0
+offset_top = 8.0
+offset_right = 1145.0
+offset_bottom = 662.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_dcwyq")
+
+[node name="gold_panel" parent="UI" instance=ExtResource("2_7t0ks")]
+position = Vector2(1009, 23)
+scale = Vector2(1, 1)
+
+[node name="Button" type="Button" parent="UI"]
+offset_left = 189.0
+offset_top = 178.0
+offset_right = 424.0
+offset_bottom = 537.0
+
+[node name="Button2" type="Button" parent="UI"]
+offset_left = 468.0
+offset_top = 177.0
+offset_right = 714.0
+offset_bottom = 534.0
+
+[node name="Button3" type="Button" parent="UI"]
+offset_left = 757.0
+offset_top = 175.0
+offset_right = 995.0
+offset_bottom = 531.0
+
+[node name="TextureButton" type="TextureButton" parent="UI"]
+offset_left = 943.0
+offset_top = 72.0
+offset_right = 1007.0
+offset_bottom = 140.0
+texture_normal = SubResource("AtlasTexture_wxrvl")
+stretch_mode = 0

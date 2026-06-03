@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://belfoh6588rki"]
+
+[ext_resource type="Texture2D" uid="uid://do58uak3wcyb7" path="res://pixelArt/EditAccets/Map/Dungeon_Tileset.png" id="1_tyktf"]
+[ext_resource type="Script" uid="uid://denjtyyi5du4g" path="res://Components/Door/door.gd" id="2_2ap5t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aif1r"]
+size = Vector2(6, 32)
+
+[node name="Door" type="Sprite2D"]
+position = Vector2(0, -1.5)
+scale = Vector2(2, 1.90323)
+texture = ExtResource("1_tyktf")
+region_enabled = true
+region_rect = Rect2(101.098, 64.0438, 5.936, 31.9331)
+script = ExtResource("2_2ap5t")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 8388608
+collision_mask = 3
+
+[node name="DoorCollision" type="CollisionShape2D" parent="StaticBody2D"]
+unique_name_in_owner = true
+shape = SubResource("RectangleShape2D_aif1r")

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="heal_item" load_steps=4 format=3 uid="uid://et85ifncxviw"]
+
+[ext_resource type="Script" uid="uid://c4w0qukp7g5xe" path="res://Components/Inventory/Items/Item_usables/heal_item.gd" id="1_fb4e0"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="2_fb4e0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n67rq"]
+atlas = ExtResource("2_fb4e0")
+region = Rect2(510.082, 1020.78, 66.7107, 66.2443)
+
+[resource]
+script = ExtResource("1_fb4e0")
+heal_amount = 10
+time_eff = 0.0
+how_much = 30.0
+id = "3"
+name = "bình máu nhỏ"
+texture = SubResource("AtlasTexture_n67rq")
+value = 10
+descrip = "hồi 10 máu khi dùng"
+can_user = true
+metadata/_custom_type_script = "uid://c4w0qukp7g5xe"

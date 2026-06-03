@@ -1,0 +1,92 @@
+[gd_scene load_steps=8 format=3 uid="uid://86hikv3jy05y"]
+
+[ext_resource type="Script" uid="uid://8sq1jmbek6lw" path="res://Components/goldTres.gd" id="1_j8ua5"]
+[ext_resource type="Texture2D" uid="uid://debw83olg4vry" path="res://pixelArt/treasure/gold_treasure.png" id="2_e3ul6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_iuhbs"]
+radius = 39.0128
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_50dtu"]
+size = Vector2(40, 12.5)
+
+[sub_resource type="Animation" id="Animation_iuhbs"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_fo7vn"]
+resource_name = "open"
+step = 0.111111
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"tongTimer"
+}]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.111111, 0.222222, 0.333333, 0.444444, 0.555555, 0.666666, 0.777777, 0.888888),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 7]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_50dtu"]
+_data = {
+&"RESET": SubResource("Animation_iuhbs"),
+&"open": SubResource("Animation_fo7vn")
+}
+
+[node name="tres" type="StaticBody2D"]
+collision_layer = 8388608
+collision_mask = 3
+script = ExtResource("1_j8ua5")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1, 1.067)
+texture = ExtResource("2_e3ul6")
+hframes = 8
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_iuhbs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_50dtu")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_50dtu")
+}
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

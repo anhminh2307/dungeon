@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Buff" load_steps=4 format=3 uid="uid://c56hplvbrp40"]
+
+[ext_resource type="Script" uid="uid://cu23hxe2cx7dn" path="res://Components/Buff_System/buff.gd" id="1_bnrah"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="2_kmgnu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bnrah"]
+atlas = ExtResource("2_kmgnu")
+region = Rect2(577.311, 4353.44, 62.5121, 62.9785)
+
+[resource]
+script = ExtResource("1_bnrah")
+name = "ATK"
+texture = SubResource("AtlasTexture_bnrah")
+value = 5.0
+increFor = "ATK"
+metadata/_custom_type_script = "uid://cu23hxe2cx7dn"

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="Shoe" load_steps=5 format=3 uid="uid://bkb8tgo37xdq2"]
+
+[ext_resource type="Resource" uid="uid://dteg1duqcwv5y" path="res://Components/Inventory/Items/itemEffect/special_effect_manager.tres" id="1_1arpr"]
+[ext_resource type="Script" uid="uid://bbwe5tgm26714" path="res://Components/Inventory/Items/Equipments/shoe.gd" id="2_op277"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="3_ulb50"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j7rei"]
+atlas = ExtResource("3_ulb50")
+region = Rect2(960.201, 8133.38, 65.2191, 57.2334)
+
+[resource]
+script = ExtResource("2_op277")
+sub_stat_type = Array[String](["SPD", "ATK"])
+random_main_stat = Vector2(5, 15)
+random_sub_stat = Vector2(5, 10)
+effect_pool = ExtResource("1_1arpr")
+main_stat = 0
+sub_stat_1 = 0
+sub_stat_2 = 0
+sub_stat_type_1 = ""
+sub_stat_type_2 = ""
+how_much = 1500
+rarity = 1
+id = ""
+name = "Giày Ninja"
+texture = SubResource("AtlasTexture_j7rei")
+value = 450
+descrip = ""
+can_user = true
+metadata/_custom_type_script = "uid://bbwe5tgm26714"

@@ -1,0 +1,135 @@
+[gd_scene load_steps=24 format=3 uid="uid://dpxfftc6o1t56"]
+
+[ext_resource type="Script" uid="uid://bdi6ofq18o6md" path="res://scripts/skill_shot.gd" id="1_4yddp"]
+[ext_resource type="Texture2D" uid="uid://db37nmyvs2hhe" path="res://pixelArt/EditAccets/skills/fireBall/001.png" id="2_sjv2t"]
+[ext_resource type="Texture2D" uid="uid://53wrs5r1qtek" path="res://pixelArt/EditAccets/skills/fireBall/002.png" id="3_x3j83"]
+[ext_resource type="Texture2D" uid="uid://ca8r4y8o8my4i" path="res://pixelArt/EditAccets/skills/fireBall/003.png" id="4_37cxu"]
+[ext_resource type="Texture2D" uid="uid://dbo15rbl1h7vk" path="res://pixelArt/EditAccets/skills/fireBall/004.png" id="5_hk1io"]
+[ext_resource type="Texture2D" uid="uid://c5nmufaqt6tdj" path="res://pixelArt/EditAccets/skills/fireBall/005.png" id="6_2wbhh"]
+[ext_resource type="Texture2D" uid="uid://j75ftiamq8dn" path="res://pixelArt/EditAccets/skills/fireBall/006.png" id="7_e8dtp"]
+[ext_resource type="Texture2D" uid="uid://r4v6w2tont1u" path="res://pixelArt/EditAccets/skills/fireBall/007.png" id="8_1ijpy"]
+[ext_resource type="Texture2D" uid="uid://dn4rots7lu2a8" path="res://pixelArt/EditAccets/skills/fireBall/008.png" id="9_hhtbt"]
+[ext_resource type="Texture2D" uid="uid://dn53g5qbkau76" path="res://pixelArt/EditAccets/skills/fireBall/009.png" id="10_0j715"]
+[ext_resource type="Texture2D" uid="uid://2oo3mn8uy54i" path="res://pixelArt/EditAccets/skills/fireBall/010.png" id="11_rb7wo"]
+[ext_resource type="Texture2D" uid="uid://bghddgm1nugr6" path="res://pixelArt/EditAccets/skills/rooks/001.png" id="12_lfxcx"]
+[ext_resource type="Texture2D" uid="uid://dvy48s1n2530e" path="res://pixelArt/EditAccets/skills/rooks/002.png" id="13_sc04c"]
+[ext_resource type="Texture2D" uid="uid://culmu4s0kl0ml" path="res://pixelArt/EditAccets/skills/rooks/003.png" id="14_ula20"]
+[ext_resource type="Texture2D" uid="uid://bue8uccjqcn1p" path="res://pixelArt/EditAccets/skills/rooks/004.png" id="15_ksby6"]
+[ext_resource type="Texture2D" uid="uid://cqgqjwyf5gpme" path="res://pixelArt/EditAccets/skills/rooks/005.png" id="16_xglpj"]
+[ext_resource type="Texture2D" uid="uid://cotgfs5k2sst4" path="res://pixelArt/EditAccets/skills/wind/001.png" id="17_mgbly"]
+[ext_resource type="Texture2D" uid="uid://dvfhkpg3hkj3x" path="res://pixelArt/EditAccets/skills/wind/002.png" id="18_gf5so"]
+[ext_resource type="Texture2D" uid="uid://bl2npkjy7m33y" path="res://pixelArt/EditAccets/skills/wind/003.png" id="19_lnixp"]
+[ext_resource type="Texture2D" uid="uid://byvkmtr2jnn1r" path="res://pixelArt/EditAccets/skills/wind/004.png" id="20_33hs3"]
+[ext_resource type="Texture2D" uid="uid://td0yb77c82wr" path="res://pixelArt/EditAccets/skills/wind/005.png" id="21_0sgtk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_25fj4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_sjv2t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_x3j83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_37cxu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hk1io")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2wbhh")
+}],
+"loop": true,
+"name": &"fire",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_e8dtp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_1ijpy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_hhtbt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_0j715")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_rb7wo")
+}],
+"loop": true,
+"name": &"fire_end",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_lfxcx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_sc04c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ula20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ksby6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_xglpj")
+}],
+"loop": true,
+"name": &"rook",
+"speed": 30.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_mgbly")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_gf5so")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_lnixp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_33hs3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_0sgtk")
+}],
+"loop": true,
+"name": &"windCut",
+"speed": 30.0
+}]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_7w84p"]
+points = PackedVector2Array(18, -5.00006, 8.99996, -10, -4.34399e-05, -12, -9.00004, -11, -17, -5.99994, -21, 4.00008, -1.086e-05, -3, 18, 5.99994)
+
+[node name="skillShot" type="Area2D" groups=["Spell"]]
+z_index = 1
+collision_layer = 128
+collision_mask = 2
+script = ExtResource("1_4yddp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." groups=["Spell"]]
+position = Vector2(6, 9.53674e-07)
+scale = Vector2(0.4375, 1.6875)
+sprite_frames = SubResource("SpriteFrames_25fj4")
+animation = &"windCut"
+frame_progress = 0.247919
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." groups=["Spell"]]
+position = Vector2(9, -0.25)
+scale = Vector2(1, 0.425)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." groups=["Spell"]]
+position = Vector2(8, 1)
+rotation = 1.5708
+shape = SubResource("ConvexPolygonShape2D_7w84p")
+debug_color = Color(0.748541, 0.159451, 0.2128, 0.42)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

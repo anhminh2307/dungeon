@@ -1,0 +1,192 @@
+[gd_scene load_steps=8 format=3 uid="uid://q4b2l0tx1i5t"]
+
+[ext_resource type="Script" uid="uid://dfb2tvv03wbss" path="res://Components/Inventory/item_ui.gd" id="1_drpda"]
+[ext_resource type="Texture2D" uid="uid://dis11dtf0u0le" path="res://pixelArt/EditAccets/Inventory/Inventory.png" id="1_lwohe"]
+[ext_resource type="FontFile" uid="uid://dmlpf005ah2pb" path="res://font-accets/Pixel Game.otf" id="3_j7xcr"]
+[ext_resource type="Texture2D" uid="uid://baf6evrkf6o34" path="res://pixelArt/EditAccets/GUI.png" id="4_drpda"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_or5uo"]
+atlas = ExtResource("1_lwohe")
+region = Rect2(464.006, 31.8823, 32.015, 32.2263)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v7fes"]
+atlas = ExtResource("4_drpda")
+region = Rect2(49.0239, 97.2112, 30.1127, 29.9824)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gqbac"]
+texture = SubResource("AtlasTexture_v7fes")
+
+[node name="item_ui" type="Control"]
+custom_minimum_size = Vector2(42, 39)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1110.0
+offset_bottom = -609.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_drpda")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1.3125, 1.21875)
+texture = SubResource("AtlasTexture_or5uo")
+centered = false
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+custom_minimum_size = Vector2(42, 39)
+layout_mode = 0
+offset_right = 44.0
+offset_bottom = 39.0
+
+[node name="Panel" type="Panel" parent="CenterContainer"]
+layout_mode = 2
+
+[node name="item_icon" type="Sprite2D" parent="CenterContainer/Panel"]
+position = Vector2(-0.5, 0.5)
+scale = Vector2(0.563636, 0.490909)
+
+[node name="Panel" type="Panel" parent="."]
+z_index = 4
+layout_mode = 0
+offset_left = 43.0
+offset_top = -6.0
+offset_right = 148.0
+offset_bottom = 74.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_gqbac")
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 5.0
+offset_right = 97.0
+offset_bottom = 15.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_j7xcr")
+theme_override_font_sizes/font_size = 16
+text = "Ngọc"
+horizontal_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Panel"]
+layout_mode = 2
+offset_left = 8.0
+offset_top = 18.0
+offset_right = 96.0
+offset_bottom = 71.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("3_j7xcr")
+theme_override_fonts/mono_font = ExtResource("3_j7xcr")
+theme_override_fonts/italics_font = ExtResource("3_j7xcr")
+theme_override_fonts/bold_italics_font = ExtResource("3_j7xcr")
+theme_override_fonts/bold_font = ExtResource("3_j7xcr")
+theme_override_font_sizes/normal_font_size = 16
+text = "dasddwq"
+
+[node name="Panel2" type="Panel" parent="."]
+z_index = 4
+layout_mode = 0
+offset_left = 44.0
+offset_top = -7.0
+offset_right = 184.0
+offset_bottom = 127.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_gqbac")
+
+[node name="Label" type="Label" parent="Panel2"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 9.0
+offset_right = 130.0
+offset_bottom = 29.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_j7xcr")
+theme_override_font_sizes/font_size = 16
+text = "kiếm ngắn"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Panel2"]
+layout_mode = 2
+offset_left = 10.0
+offset_top = 52.0
+offset_right = 129.0
+offset_bottom = 124.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("3_j7xcr")
+theme_override_fonts/mono_font = ExtResource("3_j7xcr")
+theme_override_fonts/italics_font = ExtResource("3_j7xcr")
+theme_override_fonts/bold_italics_font = ExtResource("3_j7xcr")
+theme_override_fonts/bold_font = ExtResource("3_j7xcr")
+theme_override_font_sizes/normal_font_size = 16
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel2"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 29.0
+offset_right = 129.0
+offset_bottom = 38.0
+alignment = 1
+
+[node name="Label" type="Label" parent="Panel2/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.701961, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_j7xcr")
+text = "ATK:"
+
+[node name="Label2" type="Label" parent="Panel2/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_j7xcr")
+text = "100000"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Panel2"]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 42.0
+offset_right = 69.0
+offset_bottom = 51.0
+
+[node name="Label" type="Label" parent="Panel2/HBoxContainer2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_j7xcr")
+text = "ATK:"
+
+[node name="Label2" type="Label" parent="Panel2/HBoxContainer2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_j7xcr")
+text = "10000"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Panel2"]
+layout_mode = 0
+offset_left = 73.0
+offset_top = 41.0
+offset_right = 131.0
+offset_bottom = 50.0
+alignment = 2
+
+[node name="Label" type="Label" parent="Panel2/HBoxContainer3"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_j7xcr")
+text = "ATK:"
+
+[node name="Label2" type="Label" parent="Panel2/HBoxContainer3"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_j7xcr")
+text = "10000"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 28.0
+offset_right = 40.0
+offset_bottom = 37.0
+theme_override_fonts/font = ExtResource("3_j7xcr")
+text = "123124"
+horizontal_alignment = 2
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

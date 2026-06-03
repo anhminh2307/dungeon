@@ -1,0 +1,38 @@
+[gd_scene load_steps=5 format=3 uid="uid://bymk05kq2wfnb"]
+
+[ext_resource type="Script" uid="uid://1lyln2wv62ni" path="res://scripts/bow_and_arrow.gd" id="1_i07ox"]
+[ext_resource type="Texture2D" uid="uid://g3lulqpkbq4o" path="res://pixelArt/Tiny RPG Character Asset Pack v1.03 -Free Soldier&Orc/Arrow(Projectile)/Arrow01(32x32).png" id="2_ielf3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_i07ox"]
+radius = 0.901388
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i07ox"]
+size = Vector2(18.75, 7)
+
+[node name="BowAndArrow" type="CharacterBody2D" groups=["bow_arrow"]]
+z_index = 1
+position = Vector2(2, 0)
+scale = Vector2(0.8, 0.8)
+collision_layer = 128
+collision_mask = 8388610
+script = ExtResource("1_i07ox")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(7.37499, -0.25)
+scale = Vector2(0.929687, 1)
+texture = ExtResource("2_ielf3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(10.5, 0.25)
+shape = SubResource("CircleShape2D_i07ox")
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(8.49999, -0.25)
+collision_layer = 128
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-0.625, 0.5)
+shape = SubResource("RectangleShape2D_i07ox")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

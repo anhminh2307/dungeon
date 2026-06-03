@@ -1,0 +1,114 @@
+[gd_scene load_steps=5 format=3 uid="uid://d1wlsi3jjq8r7"]
+
+[ext_resource type="Script" uid="uid://cgriwqr1it3u6" path="res://Components/Inventory/ui_inventory.gd" id="1_icudw"]
+[ext_resource type="Texture2D" uid="uid://djia2tmmjotc3" path="res://pixelArt/EditAccets/Inventory/Book.png" id="1_oaart"]
+[ext_resource type="PackedScene" uid="uid://q4b2l0tx1i5t" path="res://Components/Inventory/item_ui.tscn" id="3_icudw"]
+[ext_resource type="FontFile" uid="uid://dmlpf005ah2pb" path="res://font-accets/Pixel Game.otf" id="4_xpxy1"]
+
+[node name="UI_inventory" type="CanvasLayer"]
+script = ExtResource("1_icudw")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -3.0
+offset_top = 5.0
+offset_right = 1148.0
+offset_bottom = 649.0
+color = Color(0, 0, 0, 0.470588)
+
+[node name="Inventory" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 340.0
+offset_top = 164.0
+offset_right = 380.0
+offset_bottom = 204.0
+
+[node name="TextureRect" type="TextureRect" parent="Inventory"]
+layout_mode = 0
+offset_left = -77.0
+offset_top = -58.0
+offset_right = 555.0
+offset_bottom = 359.0
+texture = ExtResource("1_oaart")
+
+[node name="GridContainer" type="GridContainer" parent="Inventory"]
+layout_mode = 0
+offset_left = 259.0
+offset_top = 77.0
+offset_right = 493.0
+offset_bottom = 251.0
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 5
+
+[node name="item" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item2" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item3" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item4" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item5" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item6" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item7" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item8" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item9" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item10" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item11" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item12" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item13" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item14" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item15" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item16" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item17" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item18" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item19" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="item20" parent="Inventory/GridContainer" instance=ExtResource("3_icudw")]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Inventory"]
+layout_mode = 0
+offset_left = 269.0
+offset_top = 24.0
+offset_right = 488.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(0.87451, 0.643137, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_xpxy1")
+theme_override_font_sizes/font_size = 64
+text = "INVENTORY"

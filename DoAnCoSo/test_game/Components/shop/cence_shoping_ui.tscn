@@ -1,0 +1,239 @@
+[gd_scene load_steps=14 format=3 uid="uid://dimg5p1smufq6"]
+
+[ext_resource type="Texture2D" uid="uid://cx5kj55puhjxx" path="res://pixelArt/EditAccets/shop/shop_ui.png" id="1_i7y4a"]
+[ext_resource type="Script" uid="uid://bbg78qkx80ht6" path="res://Components/shop/cence_shoping_ui.gd" id="1_whbgn"]
+[ext_resource type="Texture2D" uid="uid://dis11dtf0u0le" path="res://pixelArt/EditAccets/Inventory/Inventory.png" id="3_7xhaa"]
+[ext_resource type="FontFile" uid="uid://dmlpf005ah2pb" path="res://font-accets/Pixel Game.otf" id="4_6nxph"]
+[ext_resource type="PackedScene" uid="uid://c71de707mppdu" path="res://Components/shop/shop_buy_sell_item.tscn" id="4_owgls"]
+[ext_resource type="Texture2D" uid="uid://bbim313ljc8ki" path="res://pixelArt/EditAccets/Inventory/Inventory_icons_and_text.png" id="5_h3j0g"]
+[ext_resource type="Texture2D" uid="uid://baf6evrkf6o34" path="res://pixelArt/EditAccets/GUI.png" id="8_hnugn"]
+[ext_resource type="PackedScene" uid="uid://d25s3bkloub66" path="res://Components/gold_panel.tscn" id="9_hnugn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ok41r"]
+atlas = ExtResource("3_7xhaa")
+region = Rect2(384.026, 160.027, 48.1066, 16.2466)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7hcwh"]
+atlas = ExtResource("5_h3j0g")
+region = Rect2(112.193, 102.08, 111.693, 18.9599)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5vo2j"]
+atlas = ExtResource("8_hnugn")
+region = Rect2(49.8138, 97.9785, 28.4177, 28.058)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fb05l"]
+texture = SubResource("AtlasTexture_5vo2j")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hnugn"]
+atlas = ExtResource("8_hnugn")
+region = Rect2(128.544, 240.83, 15.4786, 14.6187)
+
+[node name="Cence_shoping" type="CanvasLayer"]
+script = ExtResource("1_whbgn")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -252.0
+offset_top = -244.0
+offset_right = 1419.0
+offset_bottom = 875.0
+color = Color(0, 0, 0, 0.423529)
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 179.0
+offset_top = -2.0
+offset_right = 219.0
+offset_bottom = 38.0
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 0
+offset_right = 790.0
+offset_bottom = 637.0
+texture = ExtResource("1_i7y4a")
+
+[node name="inventory" type="GridContainer" parent="Control"]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 344.0
+offset_right = 334.0
+offset_bottom = 518.0
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 5
+
+[node name="slot_buy_sell_ui" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui2" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui3" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui4" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui5" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui6" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui7" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui8" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui9" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui10" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui11" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui12" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui13" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui14" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui15" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui16" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui17" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui18" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui19" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui20" parent="Control/inventory" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="sell" type="GridContainer" parent="Control"]
+layout_mode = 0
+offset_left = 103.0
+offset_top = 130.0
+offset_right = 337.0
+offset_bottom = 214.0
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 5
+
+[node name="slot_buy_sell_ui" parent="Control/sell" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui2" parent="Control/sell" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui3" parent="Control/sell" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui4" parent="Control/sell" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui5" parent="Control/sell" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui6" parent="Control/sell" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui7" parent="Control/sell" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui8" parent="Control/sell" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui9" parent="Control/sell" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="slot_buy_sell_ui10" parent="Control/sell" instance=ExtResource("4_owgls")]
+layout_mode = 2
+
+[node name="sell_button" type="Node2D" parent="Control"]
+position = Vector2(242, 226)
+scale = Vector2(2, 2)
+
+[node name="sell_btn" type="TextureButton" parent="Control/sell_button"]
+offset_left = 0.333333
+offset_top = 0.666667
+offset_right = 48.3333
+offset_bottom = 16.6667
+texture_normal = SubResource("AtlasTexture_ok41r")
+
+[node name="Label" type="Label" parent="Control/sell_button"]
+offset_left = 13.5
+offset_top = 5.0
+offset_right = 37.5
+offset_bottom = 14.0
+theme_override_fonts/font = ExtResource("4_6nxph")
+text = "SELL"
+
+[node name="total_sell" type="Node2D" parent="Control"]
+position = Vector2(106, 229)
+
+[node name="TextureRect" type="TextureRect" parent="Control/total_sell"]
+offset_left = -6.0
+offset_right = 134.0
+offset_bottom = 30.0
+texture = SubResource("AtlasTexture_7hcwh")
+
+[node name="Label" type="Label" parent="Control/total_sell"]
+offset_left = 10.0
+offset_top = 9.0
+offset_right = 125.0
+offset_bottom = 27.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_6nxph")
+theme_override_font_sizes/font_size = 32
+text = "0"
+horizontal_alignment = 2
+
+[node name="all_item" type="ScrollContainer" parent="Control"]
+custom_minimum_size = Vector2(335, 399)
+layout_mode = 0
+offset_left = 370.0
+offset_top = 121.0
+offset_right = 705.0
+offset_bottom = 520.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_fb05l")
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/all_item"]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 14
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/all_item/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="gold_panel" parent="Control" instance=ExtResource("9_hnugn")]
+position = Vector2(172, 301)
+scale = Vector2(1, 1)
+
+[node name="TextureButton" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 704.0
+offset_top = 76.0
+offset_right = 761.0
+offset_bottom = 133.0
+texture_normal = SubResource("AtlasTexture_hnugn")
+stretch_mode = 0
+
+[connection signal="pressed" from="Control/sell_button/sell_btn" to="." method="_on_sell_btn_pressed"]
+[connection signal="pressed" from="Control/TextureButton" to="." method="_on_texture_button_pressed"]

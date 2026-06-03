@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="Helmet" load_steps=5 format=3 uid="uid://cxmnmcl3k4si1"]
+
+[ext_resource type="Resource" uid="uid://dteg1duqcwv5y" path="res://Components/Inventory/Items/itemEffect/special_effect_manager.tres" id="1_j8nvi"]
+[ext_resource type="Script" uid="uid://et1y4c4fg6r0" path="res://Components/Inventory/Items/Equipments/helmet.gd" id="2_gakhk"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="3_2kgiw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_crndf"]
+atlas = ExtResource("3_2kgiw")
+region = Rect2(324.166, 7620.21, 56.6163, 58.1963)
+
+[resource]
+script = ExtResource("2_gakhk")
+sub_stat_type = Array[String](["DEF", "HP", "MANA"])
+random_main_stat = Vector2(6, 12)
+random_sub_stat = Vector2(5, 10)
+effect_pool = ExtResource("1_j8nvi")
+main_stat = 0
+sub_stat_1 = 0
+sub_stat_2 = 0
+sub_stat_type_1 = ""
+sub_stat_type_2 = ""
+how_much = 1000
+rarity = 0
+id = ""
+name = "Mũ sắt"
+texture = SubResource("AtlasTexture_crndf")
+value = 600
+descrip = ""
+can_user = true
+metadata/_custom_type_script = "uid://et1y4c4fg6r0"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Buff" load_steps=4 format=3 uid="uid://p6j84e6brsjm"]
+
+[ext_resource type="Script" uid="uid://cu23hxe2cx7dn" path="res://Components/Buff_System/buff.gd" id="1_eejcb"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="2_6s1fn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_507yd"]
+atlas = ExtResource("2_6s1fn")
+region = Rect2(511.245, 2874.06, 65.192, 70.0991)
+
+[resource]
+script = ExtResource("1_eejcb")
+name = "attack speed"
+texture = SubResource("AtlasTexture_507yd")
+value = 0.2
+increFor = "ATK_SPD"
+metadata/_custom_type_script = "uid://cu23hxe2cx7dn"

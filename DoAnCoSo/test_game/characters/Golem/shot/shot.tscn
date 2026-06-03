@@ -1,0 +1,89 @@
+[gd_scene load_steps=17 format=3 uid="uid://y5r3kacl7j87"]
+
+[ext_resource type="Script" uid="uid://ioiv0km11vuj" path="res://characters/Golem/shot/shot.gd" id="1_ynaop"]
+[ext_resource type="Texture2D" uid="uid://yaspu6c41gp" path="res://pixelArt/HighCoreMonsterAccess/golem/shot1.png" id="2_2lqa5"]
+[ext_resource type="Texture2D" uid="uid://c8fwuks41j1k1" path="res://pixelArt/HighCoreMonsterAccess/golem/shot2.png" id="3_on1ly"]
+[ext_resource type="Texture2D" uid="uid://ccm8nqcqltp8h" path="res://pixelArt/HighCoreMonsterAccess/golem/shot3.png" id="4_041c5"]
+[ext_resource type="Texture2D" uid="uid://dp18mtc8rkn0m" path="res://pixelArt/HighCoreMonsterAccess/golem/shot4.png" id="5_xj4kt"]
+[ext_resource type="Texture2D" uid="uid://bl8fmvn5wdlw5" path="res://pixelArt/HighCoreMonsterAccess/golem/shot5.png" id="6_a7u4p"]
+[ext_resource type="Texture2D" uid="uid://chf1ueajjt77k" path="res://pixelArt/HighCoreMonsterAccess/golem/shot6.png" id="7_ntr37"]
+[ext_resource type="Texture2D" uid="uid://d2mso71c1qq8o" path="res://pixelArt/HighCoreMonsterAccess/golem/shot_success1.png" id="8_r6lam"]
+[ext_resource type="Texture2D" uid="uid://d2hyngrnxlgoh" path="res://pixelArt/HighCoreMonsterAccess/golem/shot_success2.png" id="9_d7bex"]
+[ext_resource type="Texture2D" uid="uid://chlhon2j406kk" path="res://pixelArt/HighCoreMonsterAccess/golem/shot_success3.png" id="10_s4me4"]
+[ext_resource type="Texture2D" uid="uid://b6mqk21t8hval" path="res://pixelArt/HighCoreMonsterAccess/golem/shot_success4.png" id="11_qnhbt"]
+[ext_resource type="Texture2D" uid="uid://cbfmrwjxbkci8" path="res://pixelArt/HighCoreMonsterAccess/golem/shot_success5.png" id="12_rwaya"]
+[ext_resource type="Texture2D" uid="uid://cgd7p6ulc3jt7" path="res://pixelArt/HighCoreMonsterAccess/golem/shot_success6.png" id="13_12stu"]
+[ext_resource type="Texture2D" uid="uid://h48dibjj13uv" path="res://pixelArt/HighCoreMonsterAccess/golem/shot_success7.png" id="14_wuvca"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_730bd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_2lqa5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_on1ly")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_041c5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xj4kt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_a7u4p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ntr37")
+}],
+"loop": true,
+"name": &"default",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_r6lam")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_d7bex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_s4me4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_qnhbt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rwaya")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_12stu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_wuvca")
+}],
+"loop": false,
+"name": &"end",
+"speed": 16.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2lqa5"]
+radius = 4.0
+
+[node name="shot" type="Area2D"]
+collision_layer = 2
+collision_mask = 129
+script = ExtResource("1_ynaop")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(2.14, -1)
+scale = Vector2(0.94, 1)
+sprite_frames = SubResource("SpriteFrames_730bd")
+autoplay = "default"
+
+[node name="CollisionPolygon2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.139999, 0)
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_2lqa5")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

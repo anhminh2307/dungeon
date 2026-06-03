@@ -1,0 +1,214 @@
+[gd_scene load_steps=39 format=3 uid="uid://b2g85n7mqcls4"]
+
+[ext_resource type="Script" uid="uid://dgqmesil0kbwx" path="res://scripts/Monster_script/varus_monster.gd" id="1_aafl4"]
+[ext_resource type="PackedScene" uid="uid://ce6pw4dfv1wy" path="res://Skill/monster_skill_shot.tscn" id="2_aafl4"]
+[ext_resource type="PackedScene" uid="uid://boswhdi13xni6" path="res://Components/heal_bar.tscn" id="2_k5syy"]
+[ext_resource type="Texture2D" uid="uid://dbl1id107j8gj" path="res://pixelArt/EditAccets/varus_monster/varus_m11.png" id="3_fyhrp"]
+[ext_resource type="Texture2D" uid="uid://cmmn0l4dkltm7" path="res://pixelArt/EditAccets/varus_monster/varus_m12.png" id="4_wkuxd"]
+[ext_resource type="Texture2D" uid="uid://cjr8huj7md4g7" path="res://pixelArt/EditAccets/varus_monster/varus_m13.png" id="5_nmtlp"]
+[ext_resource type="Texture2D" uid="uid://defuawx7rap1l" path="res://pixelArt/EditAccets/varus_monster/varus_m14.png" id="6_kkjif"]
+[ext_resource type="Texture2D" uid="uid://dedapjmhxw8hr" path="res://pixelArt/EditAccets/varus_monster/varus_m15.png" id="7_g4nue"]
+[ext_resource type="Texture2D" uid="uid://pi5pwhtl2eqj" path="res://pixelArt/EditAccets/varus_monster/varus_m16.png" id="8_oe5l8"]
+[ext_resource type="Texture2D" uid="uid://r3qobekjpkkd" path="res://pixelArt/EditAccets/varus_monster/varus_m17.png" id="9_j6ngs"]
+[ext_resource type="Texture2D" uid="uid://b8wjatgnbv4pg" path="res://pixelArt/EditAccets/varus_monster/varus_m18.png" id="10_igkae"]
+[ext_resource type="Texture2D" uid="uid://bl5l3fx5ynkbx" path="res://pixelArt/EditAccets/varus_monster/varus_m19.png" id="11_1ckc4"]
+[ext_resource type="Texture2D" uid="uid://bbwn8pjrb6jth" path="res://pixelArt/EditAccets/varus_monster/varus_m20.png" id="12_rtcip"]
+[ext_resource type="Texture2D" uid="uid://bo1xjme8jayo0" path="res://pixelArt/EditAccets/varus_monster/varus_m27.png" id="13_apti0"]
+[ext_resource type="Texture2D" uid="uid://duiaa7x4d7g1c" path="res://pixelArt/EditAccets/varus_monster/varus_m28.png" id="14_mh7b0"]
+[ext_resource type="Texture2D" uid="uid://cl3lfim7fe6ob" path="res://pixelArt/EditAccets/varus_monster/varus_m29.png" id="15_5n3ha"]
+[ext_resource type="Texture2D" uid="uid://dfbdagw53ifih" path="res://pixelArt/EditAccets/varus_monster/varus_m30.png" id="16_8bcsf"]
+[ext_resource type="Texture2D" uid="uid://6olgui2bpmh2" path="res://pixelArt/EditAccets/varus_monster/varus_m31.png" id="17_kmmh3"]
+[ext_resource type="Texture2D" uid="uid://he3rs5krv21f" path="res://pixelArt/EditAccets/varus_monster/varus_m32.png" id="18_fy5nk"]
+[ext_resource type="Texture2D" uid="uid://buh41r3dhum3c" path="res://pixelArt/EditAccets/varus_monster/varus_m33.png" id="19_pwba1"]
+[ext_resource type="Texture2D" uid="uid://dngcxy754cndh" path="res://pixelArt/EditAccets/varus_monster/varus_m22.png" id="21_6iurf"]
+[ext_resource type="Texture2D" uid="uid://cfws8i4347mkr" path="res://pixelArt/EditAccets/varus_monster/varus_m23.png" id="22_lfyqd"]
+[ext_resource type="Texture2D" uid="uid://dnuemmovm64wp" path="res://pixelArt/EditAccets/varus_monster/varus_m24.png" id="23_gf8al"]
+[ext_resource type="Texture2D" uid="uid://bpvekjfom1vi2" path="res://pixelArt/EditAccets/varus_monster/varus_m25.png" id="24_mld6e"]
+[ext_resource type="Texture2D" uid="uid://cdareoc1l31e3" path="res://pixelArt/EditAccets/varus_monster/varus_m26.png" id="25_m7reg"]
+[ext_resource type="Texture2D" uid="uid://bdh6mj4fq8wqw" path="res://pixelArt/EditAccets/varus_monster/varus_m1.png" id="26_tpd8u"]
+[ext_resource type="Texture2D" uid="uid://b8k4ldf5pd278" path="res://pixelArt/EditAccets/varus_monster/varus_m2.png" id="27_k6dlg"]
+[ext_resource type="Texture2D" uid="uid://bdx88yu566re7" path="res://pixelArt/EditAccets/varus_monster/varus_m3.png" id="28_pl1j2"]
+[ext_resource type="Texture2D" uid="uid://bg0q10yc46c4j" path="res://pixelArt/EditAccets/varus_monster/varus_m4.png" id="29_g8px0"]
+[ext_resource type="Texture2D" uid="uid://d0mkrwyedjfl6" path="res://pixelArt/EditAccets/varus_monster/varus_m5.png" id="30_2d5ft"]
+[ext_resource type="Texture2D" uid="uid://djrexht74cu1j" path="res://pixelArt/EditAccets/varus_monster/varus_m6.png" id="31_rejlr"]
+[ext_resource type="Texture2D" uid="uid://caiwmwremxsmm" path="res://pixelArt/EditAccets/varus_monster/varus_m7.png" id="32_m3i3r"]
+[ext_resource type="Texture2D" uid="uid://b4rms6f8r52uf" path="res://pixelArt/EditAccets/varus_monster/varus_m8.png" id="33_trh15"]
+[ext_resource type="Texture2D" uid="uid://bgxg7clwe7lur" path="res://pixelArt/EditAccets/varus_monster/varus_m9.png" id="34_es6t6"]
+[ext_resource type="Texture2D" uid="uid://bbqskek2dm47" path="res://pixelArt/EditAccets/varus_monster/varus_m10.png" id="35_chn8b"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_onw6e"]
+radius = 9.0
+height = 24.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6546a"]
+radius = 124.501
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c52bl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_fyhrp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_wkuxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_nmtlp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_kkjif")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_g4nue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_oe5l8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_j6ngs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_igkae")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_1ckc4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rtcip")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_apti0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_mh7b0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_5n3ha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_8bcsf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_kmmh3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_fy5nk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_pwba1")
+}],
+"loop": false,
+"name": &"die",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_6iurf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_lfyqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_gf8al")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_mld6e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_m7reg")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_tpd8u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_k6dlg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_pl1j2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_g8px0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_2d5ft")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_2d5ft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_rejlr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_m3i3r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_trh15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_es6t6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_chn8b")
+}],
+"loop": false,
+"name": &"move",
+"speed": 11.0
+}]
+
+[node name="Monster" type="CharacterBody2D" groups=["enemies"]]
+collision_layer = 2
+collision_mask = 8388614
+script = ExtResource("1_aafl4")
+shot = ExtResource("2_aafl4")
+speed = 40
+MAX_HEAL = 400
+ATK = 25
+attack_cooldown = 2.5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." groups=["enemies"]]
+shape = SubResource("CapsuleShape2D_onw6e")
+
+[node name="HealBar" parent="." groups=["enemies"] instance=ExtResource("2_k5syy")]
+position = Vector2(-7, -21)
+
+[node name="hitBox" type="Area2D" parent="." groups=["enemies"]]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitBox" groups=["enemies"]]
+position = Vector2(0.5, -0.5)
+shape = SubResource("CircleShape2D_6546a")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -3)
+sprite_frames = SubResource("SpriteFrames_c52bl")
+animation = &"attack"
+autoplay = "idle"
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="."]
+path_postprocessing = 1
+avoidance_enabled = true
+radius = 100.0
+neighbor_distance = 50.0
+max_speed = 50.0
+avoidance_layers = 2
+avoidance_mask = 3
+debug_enabled = true
+
+[connection signal="body_entered" from="hitBox" to="." method="_on_hit_box_body_entered"]
+[connection signal="body_exited" from="hitBox" to="." method="_on_hit_box_body_exited"]
+[connection signal="velocity_computed" from="NavigationAgent2D" to="." method="_on_navigation_agent_2d_velocity_computed"]

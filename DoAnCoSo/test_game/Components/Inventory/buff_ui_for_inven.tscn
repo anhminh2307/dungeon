@@ -1,0 +1,43 @@
+[gd_scene load_steps=5 format=3 uid="uid://fns3xryo8hil"]
+
+[ext_resource type="Script" uid="uid://dtefkbxa1dphk" path="res://Components/Inventory/buff_ui_for_inven.gd" id="1_w6gtp"]
+[ext_resource type="Texture2D" uid="uid://baf6evrkf6o34" path="res://pixelArt/EditAccets/GUI.png" id="2_gxdag"]
+[ext_resource type="FontFile" uid="uid://dmlpf005ah2pb" path="res://font-accets/Pixel Game.otf" id="3_xjl64"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wsrbu"]
+atlas = ExtResource("2_gxdag")
+region = Rect2(162.85, 175.818, 26.3505, 47.2163)
+
+[node name="BuffUI" type="Control"]
+custom_minimum_size = Vector2(108, 153)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1044.0
+offset_bottom = -495.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_w6gtp")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(4.15385, 3.25532)
+texture = SubResource("AtlasTexture_wsrbu")
+centered = false
+
+[node name="buff_icon" type="Sprite2D" parent="."]
+position = Vector2(55, 39)
+scale = Vector2(1.09375, 0.96875)
+
+[node name="Label" type="Label" parent="."]
+custom_minimum_size = Vector2(91, 65)
+layout_mode = 0
+offset_left = 11.0
+offset_top = 79.0
+offset_right = 102.0
+offset_bottom = 144.0
+theme_override_fonts/font = ExtResource("3_xjl64")
+theme_override_font_sizes/font_size = 23
+text = "20% SKILL SCALE"
+horizontal_alignment = 1
+autowrap_mode = 2

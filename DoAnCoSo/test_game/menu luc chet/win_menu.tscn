@@ -1,0 +1,57 @@
+[gd_scene load_steps=8 format=3 uid="uid://c0fmv7x0efvyk"]
+
+[ext_resource type="Script" uid="uid://d36dvpqeimj58" path="res://menu luc chet/death_menu.gd" id="1_0gt6q"]
+[ext_resource type="Texture2D" uid="uid://d0oovuxosn146" path="res://pixelArt/wining.jpg" id="2_0gt6q"]
+[ext_resource type="Texture2D" uid="uid://baf6evrkf6o34" path="res://pixelArt/EditAccets/GUI.png" id="3_ufqb3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_28006"]
+atlas = ExtResource("3_ufqb3")
+region = Rect2(80.6423, 192.864, 31.5687, 16.1933)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0wiw2"]
+atlas = ExtResource("3_ufqb3")
+region = Rect2(144.828, 226.846, 30.6423, 13.6598)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_47ey2"]
+atlas = ExtResource("3_ufqb3")
+region = Rect2(80.6207, 175.562, 31.2595, 15.1756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ufqb3"]
+atlas = ExtResource("3_ufqb3")
+region = Rect2(145.985, 241.577, 30.303, 13.4526)
+
+[node name="winmenu" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_0gt6q")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = -162.0
+offset_top = -98.0
+offset_right = 1675.0
+offset_bottom = 918.0
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("2_0gt6q")
+
+[node name="reset" type="TextureButton" parent="."]
+offset_left = 193.0
+offset_top = 497.0
+offset_right = 225.0
+offset_bottom = 513.0
+scale = Vector2(7, 7)
+size_flags_vertical = 3
+texture_normal = SubResource("AtlasTexture_28006")
+texture_hover = SubResource("AtlasTexture_0wiw2")
+
+[node name="quit" type="TextureButton" parent="."]
+offset_left = 680.0
+offset_top = 507.0
+offset_right = 711.0
+offset_bottom = 521.0
+scale = Vector2(7, 7)
+size_flags_vertical = 3
+texture_normal = SubResource("AtlasTexture_47ey2")
+texture_hover = SubResource("AtlasTexture_ufqb3")
+
+[connection signal="pressed" from="reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]

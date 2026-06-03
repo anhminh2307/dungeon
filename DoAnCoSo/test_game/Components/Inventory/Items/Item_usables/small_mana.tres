@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="mana_item" load_steps=4 format=3 uid="uid://bvorpntxg7q07"]
+
+[ext_resource type="Script" uid="uid://da1wjkbhb0dwj" path="res://Components/Inventory/Items/Item_usables/mana_return.gd" id="1_a73ao"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="2_a73ao"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6v7gu"]
+atlas = ExtResource("2_a73ao")
+region = Rect2(321.187, 1090.37, 62.1332, 62.7704)
+
+[resource]
+script = ExtResource("1_a73ao")
+mana_heal_amount = 10
+time_eff = 0.0
+how_much = 30.0
+id = "4"
+name = "Bình mana nhỏ"
+texture = SubResource("AtlasTexture_6v7gu")
+value = 10
+descrip = "Hồi 10 mana "
+can_user = true
+metadata/_custom_type_script = "uid://da1wjkbhb0dwj"

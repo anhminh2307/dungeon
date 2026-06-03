@@ -1,0 +1,84 @@
+[gd_scene load_steps=14 format=3 uid="uid://ctuj574e64jik"]
+
+[ext_resource type="Texture2D" uid="uid://3mdavre2d62a" path="res://pixelArt/EditAccets/shop/shop_accets1.png" id="1_8f2ou"]
+[ext_resource type="Script" uid="uid://bhf6d7s5cio3h" path="res://Components/shop/shop_note.gd" id="1_e4tjy"]
+[ext_resource type="Texture2D" uid="uid://cj3dh0dn3qhvt" path="res://pixelArt/EditAccets/shop/shop_accets2.png" id="2_e4tjy"]
+[ext_resource type="Texture2D" uid="uid://tm8mqhpm27ce" path="res://pixelArt/EditAccets/shop/shop_accets3.png" id="3_bo4m8"]
+[ext_resource type="Texture2D" uid="uid://bclv5u1pgsr60" path="res://pixelArt/EditAccets/shop/shop_accets4.png" id="4_uii5x"]
+[ext_resource type="Texture2D" uid="uid://bh6t14xb8ljt0" path="res://pixelArt/EditAccets/shop/shop_accets5.png" id="5_yifw4"]
+[ext_resource type="Texture2D" uid="uid://bqy8mbv8ut3pl" path="res://pixelArt/EditAccets/shop/shop_accets6.png" id="6_twfhn"]
+[ext_resource type="Texture2D" uid="uid://chdude5ne0s4b" path="res://pixelArt/EditAccets/shop/shop_accets7.png" id="7_5jgn7"]
+[ext_resource type="Texture2D" uid="uid://d2owc4lsyr88d" path="res://pixelArt/EditAccets/shop/shop_accets8.png" id="8_8o1er"]
+[ext_resource type="Texture2D" uid="uid://vgdwj4m5aubj" path="res://pixelArt/EditAccets/shop/question_mark.png" id="9_6q8wl"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fiova"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8f2ou")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_e4tjy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_bo4m8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_uii5x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_yifw4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_twfhn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5jgn7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8o1er")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ux4qd"]
+radius = 143.968
+height = 300.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e4tjy"]
+size = Vector2(655, 435)
+
+[node name="shop_note" type="Node2D"]
+z_index = 2
+scale = Vector2(0.2, 0.2)
+script = ExtResource("1_e4tjy")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 8388608
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="StaticBody2D"]
+sprite_frames = SubResource("SpriteFrames_fiova")
+autoplay = "default"
+frame_progress = 0.234447
+centered = false
+
+[node name="Area2D" type="Area2D" parent="StaticBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D/Area2D"]
+position = Vector2(373, 457)
+rotation = 1.57952
+shape = SubResource("CapsuleShape2D_ux4qd")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(421, 234)
+texture = ExtResource("9_6q8wl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(375, 212.5)
+scale = Vector2(0.999999, 0.999999)
+shape = SubResource("RectangleShape2D_e4tjy")
+
+[connection signal="body_entered" from="StaticBody2D/Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="StaticBody2D/Area2D" to="." method="_on_area_2d_body_exited"]

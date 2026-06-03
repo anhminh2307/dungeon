@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://d25s3bkloub66"]
+
+[ext_resource type="Script" uid="uid://cfkxqrpt3l2jy" path="res://Components/gold_panel.gd" id="1_db7ih"]
+[ext_resource type="Texture2D" uid="uid://c3ttfx2bvy63u" path="res://pixelArt/EditAccets/gold.png" id="2_db7ih"]
+[ext_resource type="FontFile" uid="uid://dmlpf005ah2pb" path="res://font-accets/Pixel Game.otf" id="3_n512l"]
+
+[node name="gold_panel" type="Node2D"]
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_db7ih")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(146.667, 16.6667)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_db7ih")
+
+[node name="RichTextLabel" type="Label" parent="."]
+offset_left = 3.0
+offset_top = 6.33333
+offset_right = 89.0
+offset_bottom = 24.3333
+scale = Vector2(1.5, 1.5)
+theme_override_fonts/font = ExtResource("3_n512l")
+theme_override_font_sizes/font_size = 32
+text = "0"
+horizontal_alignment = 2

@@ -1,0 +1,92 @@
+[gd_scene load_steps=8 format=3 uid="uid://1egkuehqo7ut"]
+
+[ext_resource type="Texture2D" uid="uid://buneuf1og6e1v" path="res://pixelArt/EditAccets/Status/panel_2.png" id="1_vhntq"]
+[ext_resource type="Texture2D" uid="uid://gxwrkx7qeywb" path="res://pixelArt/HealBar/heat.png" id="6_s6sxs"]
+[ext_resource type="Texture2D" uid="uid://15hewur07vrf" path="res://pixelArt/HealBar/atk.png" id="7_pwapp"]
+[ext_resource type="Texture2D" uid="uid://d2dcdgwnd8nx4" path="res://pixelArt/HealBar/def.png" id="8_hhmjk"]
+[ext_resource type="Texture2D" uid="uid://oyi60fhavk1f" path="res://pixelArt/HealBar/spd.png" id="9_668oj"]
+[ext_resource type="Texture2D" uid="uid://bwaq68hbgmn70" path="res://pixelArt/HealBar/luck.png" id="10_xs82v"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r4mcj"]
+texture = ExtResource("1_vhntq")
+region_rect = Rect2(153.913, 1.164, 119.595, 43.6821)
+
+[node name="Status" type="Node2D"]
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+offset_left = -2.0
+offset_top = -5.0
+offset_right = 291.0
+offset_bottom = 155.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_r4mcj")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = 46.0
+offset_top = 36.0
+offset_right = 62.0
+offset_bottom = 52.0
+texture = ExtResource("7_pwapp")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+offset_left = 66.0
+offset_top = 32.0
+offset_right = 117.0
+offset_bottom = 56.0
+text = "20"
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+offset_left = 182.0
+offset_top = 37.0
+offset_right = 198.0
+offset_bottom = 53.0
+texture = ExtResource("8_hhmjk")
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="."]
+offset_left = 202.0
+offset_top = 33.0
+offset_right = 253.0
+offset_bottom = 57.0
+text = "20"
+
+[node name="TextureRect3" type="TextureRect" parent="."]
+offset_left = 44.0
+offset_top = 69.0
+offset_right = 60.0
+offset_bottom = 85.0
+texture = ExtResource("9_668oj")
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="."]
+offset_left = 64.0
+offset_top = 65.0
+offset_right = 115.0
+offset_bottom = 89.0
+text = "20"
+
+[node name="TextureRect4" type="TextureRect" parent="."]
+offset_left = 181.0
+offset_top = 70.0
+offset_right = 197.0
+offset_bottom = 86.0
+texture = ExtResource("10_xs82v")
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="."]
+offset_left = 201.0
+offset_top = 66.0
+offset_right = 252.0
+offset_bottom = 90.0
+text = "20"
+
+[node name="TextureRect5" type="TextureRect" parent="."]
+offset_left = 44.0
+offset_top = 106.0
+offset_right = 109.0
+offset_bottom = 171.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("6_s6sxs")
+
+[node name="RichTextLabel5" type="RichTextLabel" parent="."]
+offset_left = 66.0
+offset_top = 102.0
+offset_right = 117.0
+offset_bottom = 126.0
+text = "100"

@@ -1,0 +1,64 @@
+[gd_resource type="Resource" script_class="DropTable" load_steps=16 format=3 uid="uid://c0ec6k8bk47v6"]
+
+[ext_resource type="Resource" uid="uid://31gyfih203kd" path="res://Components/Inventory/Items/Equipments/armor/cm_armor.tres" id="1_ne2bh"]
+[ext_resource type="Resource" uid="uid://btkpqnnp7mk6d" path="res://Components/Inventory/Items/Equipments/armor/cm_armor_2.tres" id="2_v5gdv"]
+[ext_resource type="Script" uid="uid://dmo1wnaf15mtf" path="res://Components/Inventory/Items/Item.gd" id="3_2j333"]
+[ext_resource type="Resource" uid="uid://dp3dulurymcn1" path="res://Components/Inventory/Items/Items_cant_use/goden_ball.tres" id="4_gvf5p"]
+[ext_resource type="Resource" uid="uid://cfwlbs5v6ikyw" path="res://Components/Inventory/Items/Items_cant_use/monster_drop.tres" id="5_7korg"]
+[ext_resource type="Resource" uid="uid://et85ifncxviw" path="res://Components/Inventory/Items/Item_usables/small_potion.tres" id="6_t7moo"]
+[ext_resource type="Resource" uid="uid://bvorpntxg7q07" path="res://Components/Inventory/Items/Item_usables/small_mana.tres" id="7_8r200"]
+[ext_resource type="Resource" uid="uid://cvhhcsfyaemu3" path="res://Components/Inventory/Items/Item_usables/big_mana.tres" id="8_qp3pa"]
+[ext_resource type="Resource" uid="uid://dd0yh4pnkd0e7" path="res://Components/Inventory/Items/Equipments/helmet/cm_helmet.tres" id="9_ws726"]
+[ext_resource type="Resource" uid="uid://cxmnmcl3k4si1" path="res://Components/Inventory/Items/Equipments/helmet/cm_iron_helmet.tres" id="10_e86cm"]
+[ext_resource type="Script" uid="uid://325or3f3hsl4" path="res://Components/drop_item_manager.gd" id="11_l12ac"]
+[ext_resource type="Resource" uid="uid://bg5u8kevexon7" path="res://Components/Inventory/Items/Equipments/Shoe/cm_shoe.tres" id="12_x76re"]
+[ext_resource type="Resource" uid="uid://jhj703imr7ve" path="res://Components/Inventory/Items/Equipments/Shoe/cm_shoe_2.tres" id="13_lohko"]
+[ext_resource type="Resource" uid="uid://ddesueqfv0hug" path="res://Components/Inventory/Items/Equipments/weapons/cm_knife.tres" id="14_u1unc"]
+[ext_resource type="Resource" uid="uid://daele2v50rsh5" path="res://Components/Inventory/Items/Equipments/weapons/cm_sword.tres" id="15_m5sny"]
+
+[resource]
+script = ExtResource("11_l12ac")
+drops_cant_use = Array[ExtResource("3_2j333")]([ExtResource("4_gvf5p"), ExtResource("5_7korg")])
+drops_usable = Array[Dictionary]([{
+"change": 0.6,
+"item": ExtResource("6_t7moo")
+}, {
+"change": 0.2,
+"item": ExtResource("6_t7moo")
+}, {
+"change": 0.6,
+"item": ExtResource("7_8r200")
+}, {
+"change": 0.2,
+"item": ExtResource("8_qp3pa")
+}])
+weapons = Array[Dictionary]([{
+"change": 0.8,
+"item": ExtResource("14_u1unc")
+}, {
+"change": 0.8,
+"item": ExtResource("15_m5sny")
+}])
+helmets = Array[Dictionary]([{
+"change": 0.8,
+"item": ExtResource("9_ws726")
+}, {
+"change": 0.8,
+"item": ExtResource("10_e86cm")
+}])
+Armors = Array[Dictionary]([{
+"change": 0.8,
+"item": ExtResource("1_ne2bh")
+}, {
+"change": 0.8,
+"item": ExtResource("2_v5gdv")
+}])
+shoes = Array[Dictionary]([{
+"change": 0.8,
+"item": ExtResource("12_x76re")
+}, {
+"change": 0.8,
+"item": ExtResource("13_lohko")
+}])
+drop_equipment = null
+metadata/_custom_type_script = "uid://325or3f3hsl4"

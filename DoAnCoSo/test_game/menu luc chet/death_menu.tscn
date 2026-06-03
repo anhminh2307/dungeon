@@ -1,0 +1,53 @@
+[gd_scene load_steps=6 format=3 uid="uid://bvbcebigr4qic"]
+
+[ext_resource type="Script" uid="uid://d36dvpqeimj58" path="res://menu luc chet/death_menu.gd" id="1_gl4r0"]
+[ext_resource type="Texture2D" uid="uid://dydqsnjlulafd" path="res://pixelArt/gameover.jpg" id="2_tba24"]
+[ext_resource type="Texture2D" uid="uid://baf6evrkf6o34" path="res://pixelArt/EditAccets/GUI.png" id="3_x1uhm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_28006"]
+atlas = ExtResource("3_x1uhm")
+region = Rect2(79.601, 192.864, 32.61, 16.1933)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_47ey2"]
+atlas = ExtResource("3_x1uhm")
+region = Rect2(80.6207, 175.562, 31.2595, 14.9352)
+
+[node name="DeathMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gl4r0")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -90.0
+offset_top = -55.0
+offset_right = 1268.0
+offset_bottom = 691.0
+texture = ExtResource("2_tba24")
+
+[node name="reset" type="TextureButton" parent="."]
+layout_mode = 2
+offset_left = 253.0
+offset_top = 498.0
+offset_right = 285.0
+offset_bottom = 514.0
+scale = Vector2(7, 7)
+size_flags_vertical = 3
+texture_normal = SubResource("AtlasTexture_28006")
+
+[node name="quit" type="TextureButton" parent="."]
+layout_mode = 2
+offset_left = 714.0
+offset_top = 494.0
+offset_right = 745.0
+offset_bottom = 508.0
+scale = Vector2(7, 7)
+size_flags_vertical = 3
+texture_normal = SubResource("AtlasTexture_47ey2")
+
+[connection signal="pressed" from="reset" to="." method="_on_reset_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]

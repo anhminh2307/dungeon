@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SpecialEffect" load_steps=2 format=3 uid="uid://odaec6gmsmm6"]
+
+[ext_resource type="Script" uid="uid://c0xxjb123mgxh" path="res://Components/Inventory/Items/itemEffect/special_eff.gd" id="1_ejg45"]
+
+[resource]
+script = ExtResource("1_ejg45")
+name = "GOLD"
+discript = "có thêm 20% tỷ lệ nhận thêm 20% vàng"
+power = 20
+metadata/_custom_type_script = "uid://c0xxjb123mgxh"

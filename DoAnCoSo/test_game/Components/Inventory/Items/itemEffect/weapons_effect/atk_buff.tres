@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SpecialEffect" load_steps=2 format=3 uid="uid://cknnp1msoe7sy"]
+
+[ext_resource type="Script" uid="uid://c0xxjb123mgxh" path="res://Components/Inventory/Items/itemEffect/special_eff.gd" id="1_l7nwd"]
+
+[resource]
+script = ExtResource("1_l7nwd")
+name = "ATK"
+discript = "tăng attack"
+power = 20
+metadata/_custom_type_script = "uid://c0xxjb123mgxh"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Item" load_steps=4 format=3 uid="uid://dp3dulurymcn1"]
+
+[ext_resource type="Script" uid="uid://dmo1wnaf15mtf" path="res://Components/Inventory/Items/Item.gd" id="1_4fumt"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="2_cmlit"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qe38y"]
+atlas = ExtResource("2_cmlit")
+region = Rect2(69.3048, 1541.13, 53.1471, 56.368)
+
+[resource]
+script = ExtResource("1_4fumt")
+id = "1"
+name = "Ngọc"
+texture = SubResource("AtlasTexture_qe38y")
+value = 20
+descrip = "Có nhiều nhanh giàu"
+can_user = false
+metadata/_custom_type_script = "uid://dmo1wnaf15mtf"

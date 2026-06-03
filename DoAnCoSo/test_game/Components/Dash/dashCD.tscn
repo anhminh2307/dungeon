@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://dtot1pqbxymqa"]
+
+[ext_resource type="Script" uid="uid://d3wmfbnu24jwv" path="res://Components/Dash/dashCD.gd" id="1_ojgum"]
+[ext_resource type="Texture2D" uid="uid://lkydqybl7uae" path="res://pixelArt/EditAccets/DashCD/DashCD2.png" id="2_jt0l8"]
+[ext_resource type="Texture2D" uid="uid://5whqevjbj18y" path="res://pixelArt/EditAccets/DashCD/DashCD1.png" id="3_5v4f5"]
+[ext_resource type="Texture2D" uid="uid://d2g7yta7cs725" path="res://pixelArt/EditAccets/DashCD/DashCD3.png" id="4_3sr5h"]
+[ext_resource type="Texture2D" uid="uid://b3a3ohp16wh0f" path="res://pixelArt/EditAccets/DashCD/DashIcon.png" id="5_jt0l8"]
+
+[node name="Dash" type="Node2D"]
+z_index = 1
+scale = Vector2(0.7, 0.7)
+script = ExtResource("1_ojgum")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+fill_mode = 5
+texture_under = ExtResource("2_jt0l8")
+texture_over = ExtResource("3_5v4f5")
+texture_progress = ExtResource("4_3sr5h")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+self_modulate = Color(0.427493, 0.427493, 0.427493, 1)
+z_index = -1
+position = Vector2(47.8571, 48.6789)
+scale = Vector2(0.251116, 0.244696)
+texture = ExtResource("5_jt0l8")

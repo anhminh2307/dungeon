@@ -1,0 +1,104 @@
+[gd_scene load_steps=9 format=3 uid="uid://dw7rrt3068grh"]
+
+[ext_resource type="Script" uid="uid://dd6q62kaotd30" path="res://scripts/HpBar.gd" id="1_ldxrq"]
+[ext_resource type="Texture2D" uid="uid://cusudok2kaeh0" path="res://pixelArt/HealBar/skin_panel.png" id="2_bqcu0"]
+[ext_resource type="Texture2D" uid="uid://d3yps38aljhit" path="res://pixelArt/HealBar/health_stus_3.png" id="3_nb3rq"]
+[ext_resource type="Texture2D" uid="uid://caasua72of2yc" path="res://pixelArt/HealBar/health_stus_1.png" id="4_km1rn"]
+[ext_resource type="Texture2D" uid="uid://b43g8rc0foidy" path="res://pixelArt/HealBar/health_stus_2.png" id="5_6r8xb"]
+[ext_resource type="Texture2D" uid="uid://4pcgeq766mwx" path="res://pixelArt/HealBar/mana.png" id="6_fsoqg"]
+[ext_resource type="Texture2D" uid="uid://dmbujem88ar35" path="res://pixelArt/HealBar/avatar (2).jpg" id="7_b3ryt"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_48ao2"]
+texture = ExtResource("2_bqcu0")
+region_rect = Rect2(1.70159, 9.89818, 45.1282, 26.6518)
+
+[node name="HpBar" type="Node2D"]
+position = Vector2(-32, -2)
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_ldxrq")
+metadata/_edit_horizontal_guides_ = [-8.0, 18.0]
+
+[node name="avaterPanel" type="Panel" parent="."]
+offset_left = 66.0
+offset_top = -8.0
+offset_right = 346.0
+offset_bottom = 182.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_48ao2")
+metadata/_edit_use_anchors_ = true
+
+[node name="hpbar" type="TextureProgressBar" parent="avaterPanel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.6
+anchor_top = 0.168421
+anchor_right = 1.60043
+anchor_bottom = 0.389
+offset_right = -228.12
+offset_bottom = -34.91
+scale = Vector2(6, 6)
+mouse_filter = 2
+value = 100.0
+texture_under = ExtResource("3_nb3rq")
+texture_over = ExtResource("4_km1rn")
+texture_progress = ExtResource("5_6r8xb")
+metadata/_edit_use_anchors_ = true
+
+[node name="Node2D" type="Node2D" parent="avaterPanel/hpbar"]
+scale = Vector2(0.2, 0.2)
+
+[node name="Label" type="Label" parent="avaterPanel/hpbar/Node2D"]
+offset_left = 76.6667
+offset_top = 5.00001
+offset_right = 138.667
+offset_bottom = 28.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 0
+text = "123/150"
+metadata/_edit_use_anchors_ = true
+
+[node name="mana" type="TextureProgressBar" parent="avaterPanel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.04396
+anchor_top = 0.41
+anchor_right = 1.04396
+anchor_bottom = 0.41
+offset_left = -123.0
+offset_top = -4.0
+offset_right = -71.0
+offset_bottom = 3.0
+scale = Vector2(5, 5)
+value = 100.0
+texture_under = ExtResource("3_nb3rq")
+texture_over = ExtResource("4_km1rn")
+texture_progress = ExtResource("6_fsoqg")
+metadata/_edit_use_anchors_ = true
+
+[node name="Node2D" type="Node2D" parent="avaterPanel/mana"]
+scale = Vector2(0.2, 0.2)
+
+[node name="Label" type="Label" parent="avaterPanel/mana/Node2D"]
+offset_left = 76.6667
+offset_top = 5.33334
+offset_right = 138.667
+offset_bottom = 28.3333
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 0
+text = "123/150"
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="avaterPanel"]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 36.0
+offset_right = 257.0
+offset_bottom = 261.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("7_b3ryt")
+metadata/_edit_use_anchors_ = true
+
+[node name="RecoverHp" type="Timer" parent="."]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="RecoverHp" to="." method="_on_recover_hp_timeout"]

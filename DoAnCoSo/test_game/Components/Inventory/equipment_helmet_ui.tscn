@@ -1,0 +1,175 @@
+[gd_scene load_steps=12 format=3 uid="uid://dfejcxa115ya4"]
+
+[ext_resource type="Script" uid="uid://d200dy0y8beo6" path="res://Components/Inventory/equipment_helmet_ui.gd" id="1_k2yqn"]
+[ext_resource type="Texture2D" uid="uid://bbim313ljc8ki" path="res://pixelArt/EditAccets/Inventory/Inventory_icons_and_text.png" id="1_v86rc"]
+[ext_resource type="Texture2D" uid="uid://dis11dtf0u0le" path="res://pixelArt/EditAccets/Inventory/Inventory.png" id="2_k2yqn"]
+[ext_resource type="Texture2D" uid="uid://c3ttfx2bvy63u" path="res://pixelArt/EditAccets/gold.png" id="3_vwy7e"]
+[ext_resource type="Texture2D" uid="uid://baf6evrkf6o34" path="res://pixelArt/EditAccets/GUI.png" id="4_q0vh2"]
+[ext_resource type="FontFile" uid="uid://dmlpf005ah2pb" path="res://font-accets/Pixel Game.otf" id="5_bij0s"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dt13b"]
+atlas = ExtResource("1_v86rc")
+region = Rect2(112.436, 176.252, 111.693, 47.7992)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a85sl"]
+atlas = ExtResource("2_k2yqn")
+region = Rect2(223.708, 207.863, 16.648, 16.7651)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v7fes"]
+atlas = ExtResource("4_q0vh2")
+region = Rect2(49.0239, 97.2112, 30.1127, 29.9824)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gqbac"]
+texture = SubResource("AtlasTexture_v7fes")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l3qso"]
+atlas = ExtResource("2_k2yqn")
+region = Rect2(368.039, 208.037, 16.0928, 16.3046)
+
+[node name="item_helmet" type="Control"]
+custom_minimum_size = Vector2(115, 47)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1037.0
+offset_bottom = -601.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_k2yqn")
+
+[node name="theme" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 4.0
+offset_right = 115.0
+offset_bottom = 47.0
+texture = SubResource("AtlasTexture_dt13b")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-4, 0)
+scale = Vector2(2.9375, 2.938)
+texture = SubResource("AtlasTexture_a85sl")
+centered = false
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+custom_minimum_size = Vector2(42, 49)
+layout_mode = 0
+offset_left = -4.0
+offset_right = 114.0
+offset_bottom = 49.0
+
+[node name="Panel" type="Panel" parent="CenterContainer"]
+layout_mode = 2
+
+[node name="item_icon" type="Sprite2D" parent="CenterContainer/Panel"]
+position = Vector2(-34, -1)
+scale = Vector2(0.563068, 0.51108)
+texture = ExtResource("3_vwy7e")
+
+[node name="Panel" type="Panel" parent="."]
+visible = false
+z_index = 4
+layout_mode = 0
+offset_left = -110.0
+offset_top = -15.0
+offset_right = -5.0
+offset_bottom = 65.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_gqbac")
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 5.0
+offset_right = 97.0
+offset_bottom = 15.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_bij0s")
+theme_override_font_sizes/font_size = 16
+text = "Ngọc"
+horizontal_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Panel"]
+layout_mode = 2
+offset_left = 8.0
+offset_top = 18.0
+offset_right = 96.0
+offset_bottom = 71.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("5_bij0s")
+theme_override_fonts/mono_font = ExtResource("5_bij0s")
+theme_override_fonts/italics_font = ExtResource("5_bij0s")
+theme_override_fonts/bold_italics_font = ExtResource("5_bij0s")
+theme_override_fonts/bold_font = ExtResource("5_bij0s")
+theme_override_font_sizes/normal_font_size = 16
+text = "dasddwq"
+
+[node name="main_stat" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 8.0
+offset_right = 99.0
+offset_bottom = 17.0
+
+[node name="stat" type="Label" parent="main_stat"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_bij0s")
+theme_override_font_sizes/font_size = 16
+text = "DEF"
+
+[node name="value" type="Label" parent="main_stat"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_bij0s")
+theme_override_font_sizes/font_size = 16
+text = "10123"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 19.0
+offset_right = 106.0
+offset_bottom = 28.0
+
+[node name="stat" type="Label" parent="HBoxContainer2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_bij0s")
+text = "ATK"
+
+[node name="value" type="Label" parent="HBoxContainer2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_bij0s")
+text = "1012"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 30.0
+offset_right = 106.0
+offset_bottom = 39.0
+
+[node name="stat" type="Label" parent="HBoxContainer3"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_bij0s")
+text = "ATK"
+
+[node name="value" type="Label" parent="HBoxContainer3"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("5_bij0s")
+text = "1012"
+
+[node name="remove" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = -10.0
+offset_top = 1.0
+offset_right = 6.0
+offset_bottom = 17.0
+texture_normal = SubResource("AtlasTexture_l3qso")
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="remove" to="." method="_on_remove_pressed"]

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="Weapons" load_steps=5 format=3 uid="uid://c67q0djlumvej"]
+
+[ext_resource type="Resource" uid="uid://dteg1duqcwv5y" path="res://Components/Inventory/Items/itemEffect/special_effect_manager.tres" id="1_a637c"]
+[ext_resource type="Script" uid="uid://cbtr84mql2v1x" path="res://Components/Inventory/Items/Equipments/weapon.gd" id="2_lmygx"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="3_35f8l"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2c2c5"]
+atlas = ExtResource("3_35f8l")
+region = Rect2(1.49604, 6851.77, 59.5265, 60.5527)
+
+[resource]
+script = ExtResource("2_lmygx")
+random_main_stat = Vector2(15, 20)
+random_sub_stat = Vector2(7, 12)
+effect_pool = ExtResource("1_a637c")
+main_stat = 0
+sub_stat_1 = 0
+sub_stat_2 = 0
+sub_stat_type_1 = ""
+sub_stat_type_2 = ""
+how_much = 2000
+rarity = 2
+id = ""
+name = "Huyết Thần Kiếm"
+texture = SubResource("AtlasTexture_2c2c5")
+value = 400
+descrip = ""
+can_user = true
+metadata/_custom_type_script = "uid://cbtr84mql2v1x"

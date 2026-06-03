@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SpecialEffect" load_steps=2 format=3 uid="uid://bs3x3qe1ela2b"]
+
+[ext_resource type="Script" uid="uid://c0xxjb123mgxh" path="res://Components/Inventory/Items/itemEffect/special_eff.gd" id="1_g8n3b"]
+
+[resource]
+script = ExtResource("1_g8n3b")
+name = "DEF"
+discript = "tăng thêm giáp"
+power = 10
+metadata/_custom_type_script = "uid://c0xxjb123mgxh"

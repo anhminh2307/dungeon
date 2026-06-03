@@ -1,0 +1,104 @@
+[gd_scene load_steps=7 format=3 uid="uid://gmu7qlg5u6cp"]
+
+[ext_resource type="Script" uid="uid://bda5dlr4m1vlu" path="res://Components/Buff_System/ui_chose_buff.gd" id="1_mc2v6"]
+[ext_resource type="Texture2D" uid="uid://baf6evrkf6o34" path="res://pixelArt/EditAccets/GUI.png" id="1_mu5jh"]
+[ext_resource type="PackedScene" uid="uid://dmceqieofsn2t" path="res://Components/Buff_System/buff_ui.tscn" id="1_n86rh"]
+[ext_resource type="FontFile" uid="uid://dmlpf005ah2pb" path="res://font-accets/Pixel Game.otf" id="4_55oyh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mu5jh"]
+atlas = ExtResource("1_mu5jh")
+region = Rect2(115.131, 180.655, 41.9071, 41.5474)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_55oyh"]
+atlas = ExtResource("1_mu5jh")
+region = Rect2(1.33564, 287.35, 31.1684, 15.2289)
+
+[node name="Ui_Chose_Buff" type="CanvasLayer"]
+script = ExtResource("1_mc2v6")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -223.0
+offset_top = -135.0
+offset_right = 1380.0
+offset_bottom = 790.0
+color = Color(0, 0, 0, 0.545098)
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -223.0
+offset_top = -135.0
+offset_right = 252.0
+offset_bottom = 161.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Control"]
+position = Vector2(7, 2)
+scale = Vector2(11.0244, 7.07317)
+texture = SubResource("AtlasTexture_mu5jh")
+centered = false
+
+[node name="NinePatchRect" type="NinePatchRect" parent="Control"]
+clip_contents = true
+custom_minimum_size = Vector2(450, 260)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 2.0
+offset_right = 12.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BuffUI" parent="Control/NinePatchRect" instance=ExtResource("1_n86rh")]
+layout_mode = 1
+offset_left = 49.0
+offset_top = 70.0
+offset_right = -293.0
+offset_bottom = -37.0
+
+[node name="BuffUI2" parent="Control/NinePatchRect" instance=ExtResource("1_n86rh")]
+layout_mode = 1
+offset_left = 177.0
+offset_top = 70.0
+offset_right = -165.0
+offset_bottom = -37.0
+
+[node name="BuffUI3" parent="Control/NinePatchRect" instance=ExtResource("1_n86rh")]
+layout_mode = 1
+offset_left = 303.0
+offset_top = 71.0
+offset_right = -39.0
+offset_bottom = -36.0
+
+[node name="Label" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 28.0
+offset_right = 356.0
+offset_bottom = 64.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_55oyh")
+theme_override_font_sizes/font_size = 64
+text = "CHỌN BUFF"
+
+[node name="TextureRect" type="TextureButton" parent="Control"]
+layout_mode = 0
+offset_left = 351.0
+offset_top = 238.0
+offset_right = 382.0
+offset_bottom = 253.0
+scale = Vector2(2, 2)
+texture_normal = SubResource("AtlasTexture_55oyh")
+
+[connection signal="pressed" from="Control/TextureRect" to="." method="_on_texture_rect_pressed"]

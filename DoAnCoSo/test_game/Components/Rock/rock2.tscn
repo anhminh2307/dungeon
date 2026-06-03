@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://brfswhlsuuscr"]
+
+[ext_resource type="Texture2D" uid="uid://xdy2c1nf333v" path="res://pixelArt/Map_overworld/forest/TX Props.png" id="1_6pgxt"]
+[ext_resource type="Script" uid="uid://denjtyyi5du4g" path="res://Components/Door/door.gd" id="2_86vk2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fhge3"]
+atlas = ExtResource("1_6pgxt")
+region = Rect2(-0.547485, 5.35441, 514.033, 509.317)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_the1o"]
+size = Vector2(23.1023, 12.1528)
+
+[node name="Door" type="Sprite2D"]
+z_index = 10
+scale = Vector2(1.212, 1.152)
+texture = SubResource("AtlasTexture_fhge3")
+region_enabled = true
+region_rect = Rect2(68.5352, 481.464, 24.1025, 19.3001)
+script = ExtResource("2_86vk2")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(35.5, 6.30507)
+collision_layer = 8388608
+collision_mask = 3
+
+[node name="DoorCollision" type="CollisionShape2D" parent="StaticBody2D"]
+unique_name_in_owner = true
+position = Vector2(-35.5, -9.77729)
+shape = SubResource("RectangleShape2D_the1o")

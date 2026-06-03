@@ -1,0 +1,93 @@
+[gd_scene load_steps=4 format=3 uid="uid://racbbtu21mxr"]
+
+[ext_resource type="Script" uid="uid://bgidmh28e7gr7" path="res://scripts/spell_button.gd" id="2_6mgne"]
+[ext_resource type="Texture2D" uid="uid://cmgdubaw5yj3a" path="res://pixelArt/EditAccets/skills/skillCD.png" id="3_36ylc"]
+[ext_resource type="FontFile" uid="uid://dmlpf005ah2pb" path="res://font-accets/Pixel Game.otf" id="3_puqia"]
+
+[node name="spellButton" type="TextureButton"]
+custom_minimum_size = Vector2(40, 40)
+anchors_preset = -1
+anchor_right = 0.104
+anchor_bottom = 0.185
+offset_right = -79.808
+offset_bottom = -79.88
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3, 3)
+button_mask = 7
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("2_6mgne")
+
+[node name="Cooldown" type="TextureProgressBar" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+step = 0.01
+fill_mode = 5
+texture_progress = ExtResource("3_36ylc")
+tint_progress = Color(0, 0, 0, 0.423529)
+
+[node name="Key" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 2.66667
+offset_top = -19.0
+offset_right = 12.6667
+offset_bottom = 15.0
+grow_vertical = 0
+scale = Vector2(0.7, 0.7)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_puqia")
+theme_override_font_sizes/font_size = 32
+
+[node name="Time" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -12.0
+offset_right = 21.0
+offset_bottom = 22.0
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(0.3, 0.3)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_puqia")
+theme_override_font_sizes/font_size = 32
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="Panel" type="Panel" parent="."]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = -1
+offset_left = 1.0
+offset_top = 0.333333
+offset_right = 41.0
+offset_bottom = 40.3333
+
+[node name="mana" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 29.3333
+offset_top = -19.3333
+offset_right = 52.3333
+offset_bottom = 14.6667
+grow_vertical = 2
+scale = Vector2(0.4, 0.4)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_puqia")
+theme_override_font_sizes/font_size = 32
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="." to="." method="_on_pressed"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

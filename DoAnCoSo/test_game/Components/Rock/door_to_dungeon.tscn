@@ -1,0 +1,41 @@
+[gd_scene load_steps=7 format=3 uid="uid://bjmmj55op0obm"]
+
+[ext_resource type="Texture2D" uid="uid://xdy2c1nf333v" path="res://pixelArt/Map_overworld/forest/TX Props.png" id="1_5vckg"]
+[ext_resource type="Script" uid="uid://cmgaiblq82fmv" path="res://Components/Rock/door_to_dungeon.gd" id="1_a6ttn"]
+[ext_resource type="Script" uid="uid://t10mu4elg8sc" path="res://Components/Rock/tele_to_dungeon.gd" id="3_a6ttn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4m7hj"]
+atlas = ExtResource("1_5vckg")
+region = Rect2(28.9103, 165.927, 37.1325, 53.0507)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sn4h3"]
+radius = 9.39219
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4m7hj"]
+size = Vector2(36.965, 38.6592)
+
+[node name="Door_to_dungeon" type="Node2D"]
+z_index = 10
+scale = Vector2(1.028, 0.977)
+script = ExtResource("1_a6ttn")
+
+[node name="door_open" type="Sprite2D" parent="."]
+scale = Vector2(0.915, 0.915)
+texture = SubResource("AtlasTexture_4m7hj")
+script = ExtResource("3_a6ttn")
+
+[node name="Area2D" type="Area2D" parent="door_open"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="door_open/Area2D"]
+shape = SubResource("CircleShape2D_sn4h3")
+
+[node name="door_closed" type="Sprite2D" parent="."]
+texture = ExtResource("1_5vckg")
+region_enabled = true
+region_rect = Rect2(28.9321, 102.976, 37.1329, 50.133)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="door_closed"]
+position = Vector2(0, -6.02354)
+shape = SubResource("RectangleShape2D_4m7hj")
+
+[connection signal="body_entered" from="door_open/Area2D" to="door_open" method="_on_area_2d_body_entered"]

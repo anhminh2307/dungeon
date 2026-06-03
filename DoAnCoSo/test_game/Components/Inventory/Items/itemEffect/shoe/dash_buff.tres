@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SpecialEffect" load_steps=2 format=3 uid="uid://c1o7mvqvw3ajh"]
+
+[ext_resource type="Script" uid="uid://c0xxjb123mgxh" path="res://Components/Inventory/Items/itemEffect/special_eff.gd" id="1_xx3ki"]
+
+[resource]
+script = ExtResource("1_xx3ki")
+name = "DASH"
+discript = "giảm thời gian dash"
+power = 1
+metadata/_custom_type_script = "uid://c0xxjb123mgxh"

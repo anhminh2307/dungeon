@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Buff" load_steps=4 format=3 uid="uid://cq4fysm67cqd8"]
+
+[ext_resource type="Script" uid="uid://cu23hxe2cx7dn" path="res://Components/Buff_System/buff.gd" id="1_6i5tr"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="2_56hu7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o3aid"]
+atlas = ExtResource("2_56hu7")
+region = Rect2(127.608, 2628.07, 65.1967, 57.7456)
+
+[resource]
+script = ExtResource("1_6i5tr")
+name = "HP"
+texture = SubResource("AtlasTexture_o3aid")
+value = 10.0
+increFor = "HP"
+metadata/_custom_type_script = "uid://cu23hxe2cx7dn"

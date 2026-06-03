@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SpecialEffect" load_steps=2 format=3 uid="uid://d3tstq8k2dhdh"]
+
+[ext_resource type="Script" uid="uid://c0xxjb123mgxh" path="res://Components/Inventory/Items/itemEffect/special_eff.gd" id="1_0vgw2"]
+
+[resource]
+script = ExtResource("1_0vgw2")
+name = "MAGIC_BALL"
+discript = "có 2 quả cầu quay xung quanh bản thân gây thương"
+power = 10
+metadata/_custom_type_script = "uid://c0xxjb123mgxh"

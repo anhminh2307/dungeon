@@ -1,0 +1,288 @@
+[gd_scene load_steps=35 format=3 uid="uid://b1c8snio4v3e3"]
+
+[ext_resource type="Script" uid="uid://dfkiat1b41aid" path="res://scripts/gold.gd" id="1_7pivs"]
+[ext_resource type="Texture2D" uid="uid://c2sxcro2p8ctm" path="res://pixelArt/EditAccets/GoldCoinSpinning.png" id="2_57gt4"]
+[ext_resource type="FontFile" uid="uid://dmlpf005ah2pb" path="res://font-accets/Pixel Game.otf" id="3_vxjbv"]
+[ext_resource type="Texture2D" uid="uid://c3ttfx2bvy63u" path="res://pixelArt/EditAccets/gold.png" id="4_vxjbv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vxjbv"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(0, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bscil"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(8, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c551o"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(16, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_srxy1"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(24, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ew7b"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(32, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_upbaj"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(40, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3glw4"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(48, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tlt3x"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(56, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xb0t7"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(64, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_buuy2"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(72, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tc6c8"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(80, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mtl1o"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(88, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ncq45"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(96, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnupn"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(104, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5jpew"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(112, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f1sru"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(120, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eytwb"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(128, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ja023"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(136, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bphe5"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(144, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m5g74"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(152, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x0tyg"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(160, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wkbdu"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(168, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aijtb"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(176, 0, 8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3h82c"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(184, 0, 8, 8)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jfsqd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vxjbv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bscil")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c551o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_srxy1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ew7b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_upbaj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3glw4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tlt3x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xb0t7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_buuy2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tc6c8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mtl1o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ncq45")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wnupn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5jpew")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f1sru")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eytwb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ja023")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bphe5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m5g74")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x0tyg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wkbdu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aijtb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3h82c")
+}],
+"loop": true,
+"name": &"default",
+"speed": 16.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ek45y"]
+height = 20.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7pivs"]
+atlas = ExtResource("2_57gt4")
+region = Rect2(8, -0.033, 8, 8)
+
+[sub_resource type="Animation" id="Animation_57gt4"]
+resource_name = "Bounce"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CharacterBody2D/Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8, 1),
+"transitions": PackedFloat32Array(-0.5, -0.5, -0.5, -0.5, -0.5, -0.5),
+"update": 0,
+"values": [Vector2(0, -6), Vector2(0, 0), Vector2(0, -4), Vector2(0, 0), Vector2(0, -2), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_vxjbv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CharacterBody2D/Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(7, 2)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_bscil"]
+_data = {
+&"Bounce": SubResource("Animation_57gt4"),
+&"RESET": SubResource("Animation_vxjbv")
+}
+
+[node name="gold" type="Node2D"]
+script = ExtResource("1_7pivs")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+collision_layer = 8
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D"]
+scale = Vector2(0.9375, 1)
+sprite_frames = SubResource("SpriteFrames_jfsqd")
+autoplay = "default"
+frame_progress = 0.475341
+
+[node name="Area2D" type="Area2D" parent="CharacterBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D/Area2D"]
+shape = SubResource("CapsuleShape2D_ek45y")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+position = Vector2(7, 2)
+scale = Vector2(1.03571, 1)
+texture = SubResource("AtlasTexture_7pivs")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CharacterBody2D"]
+root_node = NodePath("../..")
+libraries = {
+&"": SubResource("AnimationLibrary_bscil")
+}
+autoplay = "Bounce"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 3.0
+offset_top = -14.0
+offset_right = 43.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.941176, 0.929412, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_vxjbv")
+text = "+2"
+
+[node name="Node2D" type="Node2D" parent="VBoxContainer"]
+scale = Vector2(0.2, 0.2)
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Node2D"]
+offset_left = 90.0
+offset_top = -20.0
+offset_right = 160.0
+offset_bottom = 54.0
+texture = ExtResource("4_vxjbv")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="body_entered" from="CharacterBody2D/Area2D" to="." method="_on_area_2d_body_entered"]

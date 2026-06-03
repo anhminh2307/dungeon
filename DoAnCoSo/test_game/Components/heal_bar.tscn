@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3 uid="uid://boswhdi13xni6"]
+
+[ext_resource type="Script" uid="uid://bue6woucj46ui" path="res://scripts/heal_bar.gd" id="1_ou051"]
+[ext_resource type="Texture2D" uid="uid://dssh3cskuofyv" path="res://pixelArt/HealBar/progress bar medium rounded progress blue.png" id="2_0atjg"]
+[ext_resource type="Texture2D" uid="uid://mro1w0a8cy0d" path="res://pixelArt/HealBar/progress bar medium rounded over.png" id="3_darpq"]
+[ext_resource type="Texture2D" uid="uid://p4382tsyjnj5" path="res://pixelArt/HealBar/progress bar medium rounded progress red.png" id="4_7texk"]
+
+[node name="HealBar" type="Node2D"]
+scale = Vector2(0.5, 0.3)
+script = ExtResource("1_ou051")
+
+[node name="healProgess" type="TextureProgressBar" parent="."]
+offset_right = 32.0
+offset_bottom = 8.0
+value = 50.0
+texture_under = ExtResource("2_0atjg")
+texture_over = ExtResource("3_darpq")
+texture_progress = ExtResource("4_7texk")
